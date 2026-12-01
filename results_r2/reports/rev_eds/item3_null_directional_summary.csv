@@ -1,0 +1,10 @@
+track,level,contaminated,null,excess
+combined,3,0.2647,0.06842,0.19627
+combined,10,0.32861,0.04384,0.28477
+combined,20,0.44328,0.15412,0.28916
+local_only,3,0.32088,0.07665,0.24424
+local_only,10,0.42125,0.09119,0.33006
+local_only,20,0.53995,0.17768,0.36228
+upstream_only,3,0.19362,0.04061,0.15302
+upstream_only,10,0.29171,0.09714,0.19457
+upstream_only,20,0.3513,0.20254,0.14876

@@ -1,0 +1,76 @@
+file,result,detail
+figures/asymmetry_L10_10bin.csv,equal within 1e-09,
+figures/asymmetry_L10_5bin.csv,identical,
+figures/asymmetry_protocol_b_10bin_L10.csv,DIFFERS,max |difference| 24 in n_pixels
+figures/asymmetry_protocol_b_10bin_L20.csv,DIFFERS,max |difference| 24 in n_pixels
+figures/asymmetry_protocol_b_10bin_L3.csv,DIFFERS,max |difference| 24 in n_pixels
+figures/asymmetry_protocol_b_5bin_L10.csv,DIFFERS,max |difference| 24 in n_pixels
+figures/asymmetry_protocol_b_5bin_L20.csv,DIFFERS,max |difference| 24 in n_pixels
+figures/asymmetry_protocol_b_5bin_L3.csv,DIFFERS,max |difference| 24 in n_pixels
+figures/overpred_pleniusculus_L10.csv,equal within 1e-09,
+figures/overpred_pleniusculus_L20.csv,equal within 1e-09,
+figures/overpred_pleniusculus_L3.csv,equal within 1e-09,
+figures/panel_conformal.csv,equal within 1e-09,
+figures/panel_conformal_protocol_b.csv,equal within 1e-09,
+figures/panel_summary.csv,equal within 1e-09,
+figures/panel_summary_protocol_b.csv,equal within 1e-09,
+reports/rev2_eds/id_audit_batches.csv,needs coordinates (not regenerated),
+reports/rev2_eds/id_audit_units.csv,needs coordinates (not regenerated),
+reports/rev2_eds/numbers_sheet.csv,identical,
+reports/rev2_eds/occurrences_by_region.csv,needs coordinates (not regenerated),
+reports/rev2_eds/rerun_a_gate.csv,identical,
+reports/rev2_eds/rerun_a_nested_vif.csv,identical,
+reports/rev2_eds/rerun_b_max_tss.csv,identical,
+reports/rev2_eds/rerun_c_pool200.csv,identical,
+reports/rev2_eds/rerun_c_pool200_bins.csv,identical,
+reports/rev2_eds/rerun_c_pool_sizes.csv,identical,
+reports/rev2_eds/rerun_d_odonata_replacement_bands.csv,identical,
+reports/rev2_eds/rerun_d_odonata_replacement_reps.csv,identical,
+reports/rev2_eds/sens_clean_batches.csv,identical,
+reports/rev2_eds/sens_clean_batches_units.csv,identical,
+reports/rev2_eds/table2_coverage_by_unit.csv,identical,
+reports/rev2_eds/table3_silent.csv,DIFFERS,max |difference| 0.001 in cv_auc_change_mean
+reports/rev2_eds/tableS_protocol_a.csv,identical,
+reports/rev2_eds/tableS_upstream_coverage.csv,identical,
+reports/rev_eds/calibration_audit.csv,identical,
+reports/rev_eds/diag_upstream_missingness.csv,identical,
+reports/rev_eds/four_unit_sensitivity.csv,identical,
+reports/rev_eds/gate_protocol_b_repro.csv,identical,
+reports/rev_eds/interval_definition_check.csv,DIFFERS,max |difference| 0.0023 in auc
+reports/rev_eds/item1_protocol_a_join.csv,identical,
+reports/rev_eds/item1_protocol_a_oos.csv,DIFFERS,max |difference| 0.0001 in delta_boyce
+reports/rev_eds/item1_protocol_b_join.csv,DIFFERS,max |difference| 0.0114 in delta_auc
+reports/rev_eds/item1_protocol_b_oos.csv,DIFFERS,max |difference| 0.0114 in auc
+reports/rev_eds/item2_calibrated_panel.csv,DIFFERS,max |difference| 0.00719 in gradient
+reports/rev_eds/item2_member_reliability.csv,identical,
+reports/rev_eds/item2b_fixed_map_calibration.csv,DIFFERS,max |difference| 0.00768 in gradient
+reports/rev_eds/item3_null_directional_bins.csv,DIFFERS,max |difference| 24 in n
+reports/rev_eds/item3_null_directional_summary.csv,DIFFERS,max |difference| 0.00138 in excess
+reports/rev_eds/item4_composition.csv,identical,
+reports/rev_eds/item4_predictor_shift.csv,identical,
+reports/rev_eds/item4b_metadata_by_class.csv,identical,
+reports/rev_eds/m1_deployment_coverage.csv,DIFFERS,max |difference| 0.00109 in vs_reconstructed_cov_uncorrected
+reports/rev_eds/m1_deployment_summary.csv,DIFFERS,max |difference| 7.97e-05 in pearson_r
+reports/rev_eds/memorization_control_protocol_b.csv,identical,
+reports/rev_eds/memorization_control_protocol_b_bins.csv,identical,
+reports/rev_eds/null_coverage.csv,identical,
+reports/rev_eds/odonata_null_bands.csv,identical,
+reports/rev_eds/odonata_null_reps.csv,identical,
+reports/rev_eds/peak_vs_contaminants.csv,identical,
+reports/rev_eds/predictors_s3.csv,identical,
+reports/rev_eds/protocol_a_null_panel.csv,identical,
+reports/rev_eds/protocol_b_platt_agreement.csv,identical,
+reports/rev_eds/protocol_b_platt_bins.csv,DIFFERS,max |difference| 24 in n
+reports/rev_eds/protocol_b_platt_oos.csv,DIFFERS,max |difference| 0.0114 in auc
+reports/rev_eds/protocol_b_platt_panel.csv,identical,
+reports/rev_eds/protocol_b_platt_strata.csv,identical,
+reports/rev_eds/protocol_b_repro_all.csv,equal within 1e-09,
+reports/rev_eds/r313_unchanged.csv,identical,
+reports/rev_eds/r313_unchanged_conditions.csv,DIFFERS,max |difference| 0.005 in clean_cv_auc
+reports/rev_eds/r314_inflation_divergence.csv,DIFFERS,max |difference| 0.0014 in rho_abs
+reports/rev_eds/table1.csv,DIFFERS,max |difference| 0.005 in B_auc_upstream_only
+reports/rev_eds/table_s1_units.csv,identical,
+reports/rev_eds/upstream_first_order_check.csv,identical,
+reports/rev_eds/worked_case_flips.csv,identical,
+reports/rev_eds/worked_case_null_bands.csv,identical,
+reports/rev_eds/worked_case_null_coverage.csv,identical,

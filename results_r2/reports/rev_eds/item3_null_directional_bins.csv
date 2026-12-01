@@ -1,0 +1,1323 @@
+binning,bin,frac_over,mean_diff,n,entity,entity_dir,track,level,source
+benchmark,0,0.84236,0.00253,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,contaminated
+benchmark,1,0.80302,0.0037,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,contaminated
+benchmark,2,0.75738,0.00524,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,contaminated
+benchmark,3,0.6341,0.00584,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,contaminated
+benchmark,4,0.52169,0.00252,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,contaminated
+bland_altman,0,0.83449,0.0023,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,contaminated
+bland_altman,1,0.80126,0.00341,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,contaminated
+bland_altman,2,0.75396,0.00493,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,contaminated
+bland_altman,3,0.6282,0.00532,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,contaminated
+bland_altman,4,0.54063,0.00388,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,contaminated
+benchmark,0,0.53411,0.00017,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,null
+benchmark,1,0.53286,0.00029,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,null
+benchmark,2,0.53825,0.00059,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,null
+benchmark,3,0.53338,0.00102,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,null
+benchmark,4,0.4662,-0.00143,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,null
+bland_altman,0,0.52469,8e-05,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,null
+bland_altman,1,0.53162,0.00016,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,null
+bland_altman,2,0.53618,0.00037,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,null
+bland_altman,3,0.52872,0.00063,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,null
+bland_altman,4,0.48359,-0.00061,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,3,null
+benchmark,0,0.93831,0.00645,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,contaminated
+benchmark,1,0.92475,0.01057,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,contaminated
+benchmark,2,0.8821,0.01453,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,contaminated
+benchmark,3,0.69765,0.01378,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,contaminated
+benchmark,4,0.55791,0.00846,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,contaminated
+bland_altman,0,0.92982,0.00578,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,contaminated
+bland_altman,1,0.9233,0.00992,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,contaminated
+bland_altman,2,0.87465,0.01286,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,contaminated
+bland_altman,3,0.68595,0.0131,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,contaminated
+bland_altman,4,0.587,0.01213,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,contaminated
+benchmark,0,0.45834,-0.00025,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,null
+benchmark,1,0.50481,-0.00021,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,null
+benchmark,2,0.51993,-0.00036,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,null
+benchmark,3,0.47894,-0.0014,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,null
+benchmark,4,0.38371,-0.00583,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,null
+bland_altman,0,0.44561,-0.0004,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,null
+bland_altman,1,0.50409,-0.00036,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,null
+bland_altman,2,0.51868,-0.00062,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,null
+bland_altman,3,0.47583,-0.00177,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,null
+bland_altman,4,0.40151,-0.0049,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,10,null
+benchmark,0,0.97216,0.01318,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,contaminated
+benchmark,1,0.9647,0.0206,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,contaminated
+benchmark,2,0.9293,0.02684,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,contaminated
+benchmark,3,0.72736,0.02461,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,contaminated
+benchmark,4,0.55709,0.01451,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,contaminated
+bland_altman,0,0.96356,0.01197,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,contaminated
+bland_altman,1,0.96367,0.0189,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,contaminated
+bland_altman,2,0.92237,0.02338,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,contaminated
+bland_altman,3,0.69703,0.0228,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,contaminated
+bland_altman,4,0.60397,0.02267,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,contaminated
+benchmark,0,0.35856,-0.00106,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,null
+benchmark,1,0.34851,-0.00217,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,null
+benchmark,2,0.37077,-0.00342,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,null
+benchmark,3,0.38247,-0.00557,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,null
+benchmark,4,0.29945,-0.0116,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,null
+bland_altman,0,0.345,-0.00125,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,null
+bland_altman,1,0.34924,-0.00233,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,null
+bland_altman,2,0.36715,-0.00392,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,null
+bland_altman,3,0.37915,-0.00592,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,null
+bland_altman,4,0.31922,-0.01042,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,local_only,20,null
+benchmark,0,0.77839,0.00115,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,contaminated
+benchmark,1,0.67964,0.00225,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,contaminated
+benchmark,2,0.8571,0.00305,25934,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,contaminated
+benchmark,3,0.50836,0.00083,3049,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,contaminated
+bland_altman,0,0.77156,0.00104,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,contaminated
+bland_altman,1,0.67674,0.00185,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,contaminated
+bland_altman,2,0.62012,0.00523,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,contaminated
+bland_altman,3,1.0,0.00159,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,contaminated
+bland_altman,4,0.85084,0.00212,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,contaminated
+benchmark,0,0.72819,0.0007,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,null
+benchmark,1,0.5871,0.00076,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,null
+benchmark,2,0.17572,-0.00032,25934,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,null
+benchmark,3,0.44834,-0.00278,3049,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,null
+bland_altman,0,0.71928,0.00063,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,null
+bland_altman,1,0.58679,0.00053,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,null
+bland_altman,2,0.47542,-7e-05,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,null
+bland_altman,3,0.0,-0.00051,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,null
+bland_altman,4,0.14698,-0.00087,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,3,null
+benchmark,0,0.8555,0.00307,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,contaminated
+benchmark,1,0.64817,0.00373,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,contaminated
+benchmark,2,0.85899,0.00737,25934,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,contaminated
+benchmark,3,0.5369,0.00597,3049,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,contaminated
+bland_altman,0,0.84173,0.00249,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,contaminated
+bland_altman,1,0.646,0.0029,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,contaminated
+bland_altman,2,0.62882,0.01097,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,contaminated
+bland_altman,3,1.0,0.00504,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,contaminated
+bland_altman,4,0.86244,0.00705,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,contaminated
+benchmark,0,0.70417,0.00068,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,null
+benchmark,1,0.45202,-0.00064,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,null
+benchmark,2,0.79305,-0.00119,25934,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,null
+benchmark,3,0.38111,-0.0074,3049,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,null
+bland_altman,0,0.6933,0.00056,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,null
+bland_altman,1,0.45223,-0.00101,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,null
+bland_altman,2,0.44623,-0.00346,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,null
+bland_altman,3,1.0,0.0001,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,null
+bland_altman,4,0.81358,-0.00167,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,10,null
+benchmark,0,0.90187,0.00456,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,contaminated
+benchmark,1,0.67912,0.00599,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,contaminated
+benchmark,2,0.86122,0.01229,25934,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,contaminated
+benchmark,3,0.60643,0.01384,3049,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,contaminated
+bland_altman,0,0.88624,0.0037,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,contaminated
+bland_altman,1,0.67695,0.00499,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,contaminated
+bland_altman,2,0.63586,0.01661,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,contaminated
+bland_altman,3,1.0,0.00859,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,contaminated
+bland_altman,4,0.88521,0.01402,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,contaminated
+benchmark,0,0.74413,0.00079,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,null
+benchmark,1,0.47925,-0.00062,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,null
+benchmark,2,0.11626,-0.00383,25934,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,null
+benchmark,3,0.32207,-0.0118,3049,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,null
+bland_altman,0,0.73295,0.00066,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,null
+bland_altman,1,0.47894,-0.00124,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,null
+bland_altman,2,0.31984,-0.00743,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,null
+bland_altman,3,0.0,-0.00176,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,null
+bland_altman,4,0.10537,-0.00406,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,upstream_only,20,null
+benchmark,0,0.74982,0.00161,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,contaminated
+benchmark,1,0.74785,0.00291,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,contaminated
+benchmark,2,0.73647,0.00436,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,contaminated
+benchmark,3,0.61205,0.0038,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,contaminated
+benchmark,4,0.53763,0.00405,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,contaminated
+bland_altman,0,0.74102,0.00139,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,contaminated
+bland_altman,1,0.74661,0.00267,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,contaminated
+bland_altman,2,0.73336,0.00413,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,contaminated
+bland_altman,3,0.60429,0.0032,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,contaminated
+bland_altman,4,0.55853,0.00533,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,contaminated
+benchmark,0,0.5664,0.0003,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,null
+benchmark,1,0.50212,0.00011,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,null
+benchmark,2,0.5163,0.0005,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,null
+benchmark,3,0.47997,-0.00012,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,null
+benchmark,4,0.46952,-0.00107,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,null
+bland_altman,0,0.55646,0.00019,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,null
+bland_altman,1,0.50119,-1e-05,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,null
+bland_altman,2,0.51382,0.00031,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,null
+bland_altman,3,0.47397,-0.0006,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,null
+bland_altman,4,0.48887,-0.00018,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,3,null
+benchmark,0,0.87248,0.00473,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,contaminated
+benchmark,1,0.85529,0.00851,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,contaminated
+benchmark,2,0.8347,0.01173,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,contaminated
+benchmark,3,0.68916,0.01148,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,contaminated
+benchmark,4,0.58617,0.01132,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,contaminated
+bland_altman,0,0.86057,0.00406,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,contaminated
+bland_altman,1,0.85198,0.00759,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,contaminated
+bland_altman,2,0.83418,0.01127,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,contaminated
+bland_altman,3,0.67622,0.00987,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,contaminated
+bland_altman,4,0.61484,0.01498,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,contaminated
+benchmark,0,0.34665,-0.00081,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,null
+benchmark,1,0.39768,-0.00128,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,null
+benchmark,2,0.47738,-0.00093,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,null
+benchmark,3,0.4396,-0.00229,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,null
+benchmark,4,0.38981,-0.00574,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,null
+bland_altman,0,0.33671,-0.00096,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,null
+bland_altman,1,0.39437,-0.00146,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,null
+bland_altman,2,0.47687,-0.00108,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,null
+bland_altman,3,0.43246,-0.00292,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,null
+bland_altman,4,0.41072,-0.00463,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,10,null
+benchmark,0,0.9381,0.00942,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,contaminated
+benchmark,1,0.9381,0.01652,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,contaminated
+benchmark,2,0.87475,0.02058,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,contaminated
+benchmark,3,0.6872,0.01886,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,contaminated
+benchmark,4,0.59901,0.01992,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,contaminated
+bland_altman,0,0.93096,0.0082,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,contaminated
+bland_altman,1,0.93117,0.01438,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,contaminated
+bland_altman,2,0.86927,0.01872,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,contaminated
+bland_altman,3,0.66194,0.0162,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,contaminated
+bland_altman,4,0.64383,0.02779,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,contaminated
+benchmark,0,0.22772,-0.00171,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,null
+benchmark,1,0.23724,-0.00341,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,null
+benchmark,2,0.27119,-0.0045,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,null
+benchmark,3,0.31001,-0.00701,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,null
+benchmark,4,0.2951,-0.01219,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,null
+bland_altman,0,0.2184,-0.00192,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,null
+bland_altman,1,0.23631,-0.00359,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,null
+bland_altman,2,0.26954,-0.00468,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,null
+bland_altman,3,0.30225,-0.00778,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,null
+bland_altman,4,0.31477,-0.01085,9661,Procambarus clarkii (alien),Procambarus_clarkii_alien,combined,20,null
+benchmark,0,0.8449,0.02754,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,contaminated
+benchmark,1,0.64073,0.01206,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,contaminated
+benchmark,2,0.54729,0.00845,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,contaminated
+benchmark,3,0.51531,0.00583,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,contaminated
+benchmark,4,0.42744,-0.00221,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,contaminated
+bland_altman,0,0.80385,0.02087,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,contaminated
+bland_altman,1,0.62871,0.01291,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,contaminated
+bland_altman,2,0.54865,0.00909,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,contaminated
+bland_altman,3,0.53232,0.00693,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,contaminated
+bland_altman,4,0.46213,0.00185,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,contaminated
+benchmark,0,0.53515,0.00046,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,null
+benchmark,1,0.46995,-0.00028,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,null
+benchmark,2,0.43797,-0.00063,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,null
+benchmark,3,0.44908,-0.00143,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,null
+benchmark,4,0.43492,-0.0036,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,null
+bland_altman,0,0.52109,0.00023,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,null
+bland_altman,1,0.46428,-0.00055,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,null
+bland_altman,2,0.4323,-0.0011,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,null
+bland_altman,3,0.4509,-0.00192,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,null
+bland_altman,4,0.4585,-0.00214,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,3,null
+benchmark,0,0.83832,0.08245,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,contaminated
+benchmark,1,0.60059,0.03399,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,contaminated
+benchmark,2,0.50261,0.01918,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,contaminated
+benchmark,3,0.48061,0.0129,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,contaminated
+benchmark,4,0.39161,-0.00317,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,contaminated
+bland_altman,0,0.70159,0.0354,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,contaminated
+bland_altman,1,0.5795,0.03791,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,contaminated
+bland_altman,2,0.54253,0.03312,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,contaminated
+bland_altman,3,0.53005,0.02715,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,contaminated
+bland_altman,4,0.46009,0.01177,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,contaminated
+benchmark,0,0.38934,-0.00167,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,null
+benchmark,1,0.3985,-0.00206,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,null
+benchmark,2,0.3756,-0.00311,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,null
+benchmark,3,0.35518,-0.00547,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,null
+benchmark,4,0.35533,-0.00841,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,null
+bland_altman,0,0.37438,-0.00198,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,null
+bland_altman,1,0.38898,-0.00252,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,null
+bland_altman,2,0.37514,-0.00344,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,null
+bland_altman,3,0.35382,-0.00621,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,null
+bland_altman,4,0.38163,-0.00656,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,10,null
+benchmark,0,0.86803,0.13406,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,contaminated
+benchmark,1,0.60172,0.05554,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,contaminated
+benchmark,2,0.49716,0.03013,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,contaminated
+benchmark,3,0.46677,0.01716,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,contaminated
+benchmark,4,0.34921,-0.00975,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,contaminated
+bland_altman,0,0.6424,0.03513,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,contaminated
+bland_altman,1,0.55999,0.04804,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,contaminated
+bland_altman,2,0.56271,0.06086,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,contaminated
+bland_altman,3,0.55999,0.05798,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,contaminated
+bland_altman,4,0.45782,0.02514,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,contaminated
+benchmark,0,0.53197,-0.00016,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,null
+benchmark,1,0.4205,-0.00126,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,null
+benchmark,2,0.32161,-0.00466,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,null
+benchmark,3,0.291,-0.00919,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,null
+benchmark,4,0.29297,-0.01411,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,null
+bland_altman,0,0.50998,-0.00077,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,null
+bland_altman,1,0.41325,-0.00175,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,null
+bland_altman,2,0.32456,-0.00489,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,null
+bland_altman,3,0.29122,-0.0102,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,null
+bland_altman,4,0.31905,-0.01177,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,local_only,20,null
+benchmark,0,0.77551,0.00968,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,contaminated
+benchmark,1,0.55591,0.00426,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,contaminated
+benchmark,2,0.98257,0.01109,9295,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,contaminated
+benchmark,3,0.42868,-0.00288,3933,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,contaminated
+bland_altman,0,0.75964,0.00834,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,contaminated
+bland_altman,1,0.55818,0.00471,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,contaminated
+bland_altman,2,0.94851,0.01035,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,contaminated
+bland_altman,3,1.0,0.01137,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,contaminated
+bland_altman,4,0.51882,-2e-05,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,contaminated
+benchmark,0,0.50952,0.00022,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,null
+benchmark,1,0.44341,-0.00049,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,null
+benchmark,2,0.98096,0.00089,9295,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,null
+benchmark,3,0.45614,-0.00291,3933,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,null
+bland_altman,0,0.49932,-3e-05,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,null
+bland_altman,1,0.44228,-0.00085,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,null
+bland_altman,2,0.95532,0.00067,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,null
+bland_altman,3,1.0,0.00091,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,null
+bland_altman,4,0.53084,-0.00169,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,3,null
+benchmark,0,0.84354,0.03699,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,contaminated
+benchmark,1,0.51871,0.01081,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,contaminated
+benchmark,2,0.98236,0.02874,9295,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,contaminated
+benchmark,3,0.39181,-0.00397,3933,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,contaminated
+bland_altman,0,0.79297,0.0257,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,contaminated
+bland_altman,1,0.54185,0.01761,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,contaminated
+bland_altman,2,0.93105,0.02664,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,contaminated
+bland_altman,3,1.0,0.02958,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,contaminated
+bland_altman,4,0.51678,0.00531,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,contaminated
+benchmark,0,0.34739,-0.00328,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,null
+benchmark,1,0.44885,-0.00144,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,null
+benchmark,2,0.01571,-0.00063,9295,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,null
+benchmark,3,0.40325,-0.00612,3933,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,null
+bland_altman,0,0.33605,-0.00372,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,null
+bland_altman,1,0.44659,-0.00197,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,null
+bland_altman,2,0.03334,-0.00081,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,null
+bland_altman,3,0.0,-0.00058,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,null
+bland_altman,4,0.37302,-0.00441,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,10,null
+benchmark,0,0.86803,0.07158,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,contaminated
+benchmark,1,0.50851,0.02062,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,contaminated
+benchmark,2,0.98053,0.04803,9295,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,contaminated
+benchmark,3,0.31579,-0.01099,3933,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,contaminated
+bland_altman,0,0.77256,0.03985,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,contaminated
+bland_altman,1,0.54684,0.03674,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,contaminated
+bland_altman,2,0.9179,0.046,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,contaminated
+bland_altman,3,1.0,0.04955,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,contaminated
+bland_altman,4,0.48798,0.01152,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,contaminated
+benchmark,0,0.39365,-0.00408,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,null
+benchmark,1,0.379,-0.00611,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,null
+benchmark,2,0.0128,-0.00164,9295,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,null
+benchmark,3,0.38215,-0.01055,3933,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,null
+bland_altman,0,0.36644,-0.00535,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,null
+bland_altman,1,0.38988,-0.00636,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,null
+bland_altman,2,0.02903,-0.00224,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,null
+bland_altman,3,0.0,-0.00143,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,null
+bland_altman,4,0.3551,-0.00767,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,upstream_only,20,null
+benchmark,0,0.6941,0.00932,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,contaminated
+benchmark,1,0.67521,0.01074,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,contaminated
+benchmark,2,0.65298,0.01334,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,contaminated
+benchmark,3,0.60898,0.01211,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,contaminated
+benchmark,4,0.48277,0.00037,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,contaminated
+bland_altman,0,0.65986,0.00687,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,contaminated
+bland_altman,1,0.65661,0.00831,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,contaminated
+bland_altman,2,0.64618,0.01101,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,contaminated
+bland_altman,3,0.63484,0.01422,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,contaminated
+bland_altman,4,0.51655,0.00546,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,contaminated
+benchmark,0,0.54558,0.00044,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,null
+benchmark,1,0.49195,9e-05,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,null
+benchmark,2,0.47108,-0.00029,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,null
+benchmark,3,0.4636,-0.00121,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,null
+benchmark,4,0.44626,-0.00298,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,null
+bland_altman,0,0.52971,0.00016,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,null
+bland_altman,1,0.48265,-0.0002,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,null
+bland_altman,2,0.46881,-0.00074,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,null
+bland_altman,3,0.467,-0.00157,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,null
+bland_altman,4,0.47029,-0.0016,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,3,null
+benchmark,0,0.7229,0.03378,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,contaminated
+benchmark,1,0.66591,0.03232,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,contaminated
+benchmark,2,0.63801,0.03363,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,contaminated
+benchmark,3,0.5888,0.02743,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,contaminated
+benchmark,4,0.44762,0.00214,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,contaminated
+bland_altman,0,0.62245,0.01553,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,contaminated
+bland_altman,1,0.62826,0.02037,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,contaminated
+bland_altman,2,0.65434,0.03046,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,contaminated
+bland_altman,3,0.64232,0.0417,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,contaminated
+bland_altman,4,0.51587,0.02124,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,contaminated
+benchmark,0,0.31746,-0.00214,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,null
+benchmark,1,0.35382,-0.0024,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,null
+benchmark,2,0.36947,-0.00339,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,null
+benchmark,3,0.3951,-0.00488,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,null
+benchmark,4,0.38526,-0.00689,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,null
+bland_altman,0,0.30317,-0.00249,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,null
+bland_altman,1,0.34225,-0.00278,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,null
+bland_altman,2,0.36562,-0.00394,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,null
+bland_altman,3,0.39964,-0.00512,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,null
+bland_altman,4,0.41043,-0.00536,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,10,null
+benchmark,0,0.78231,0.0602,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,contaminated
+benchmark,1,0.66614,0.05343,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,contaminated
+benchmark,2,0.62758,0.05329,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,contaminated
+benchmark,3,0.577,0.04107,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,contaminated
+benchmark,4,0.4102,-0.00046,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,contaminated
+bland_altman,0,0.62721,0.01862,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,contaminated
+bland_altman,1,0.6024,0.02761,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,contaminated
+bland_altman,2,0.65548,0.04909,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,contaminated
+bland_altman,3,0.65298,0.07005,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,contaminated
+bland_altman,4,0.52517,0.04215,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,contaminated
+benchmark,0,0.48345,-8e-05,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,null
+benchmark,1,0.46405,-0.00125,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,null
+benchmark,2,0.38852,-0.00348,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,null
+benchmark,3,0.3418,-0.008,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,null
+benchmark,4,0.30998,-0.0128,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,null
+bland_altman,0,0.45805,-0.00076,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,null
+bland_altman,1,0.45475,-0.00174,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,null
+bland_altman,2,0.38694,-0.00405,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,null
+bland_altman,3,0.35155,-0.0085,4409,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,null
+bland_altman,4,0.33651,-0.01057,4410,Pacifastacus leniusculus (alien),Pacifastacus_leniusculus_alien,combined,20,null
+benchmark,0,0.89268,0.00929,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,contaminated
+benchmark,1,0.73389,0.01077,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,contaminated
+benchmark,2,0.64535,0.01196,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,contaminated
+benchmark,3,0.56584,0.01013,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,contaminated
+benchmark,4,0.45612,-0.00091,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,contaminated
+bland_altman,0,0.88039,0.0082,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,contaminated
+bland_altman,1,0.71432,0.00832,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,contaminated
+bland_altman,2,0.62704,0.00922,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,contaminated
+bland_altman,3,0.58064,0.01187,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,contaminated
+bland_altman,4,0.49147,0.00362,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,contaminated
+benchmark,0,0.61234,0.00109,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,null
+benchmark,1,0.51242,0.00031,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,null
+benchmark,2,0.4926,-0.00017,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,null
+benchmark,3,0.46677,-0.00114,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,null
+benchmark,4,0.42703,-0.00418,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,null
+bland_altman,0,0.59955,0.00077,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,null
+bland_altman,1,0.49987,-0.00034,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,null
+bland_altman,2,0.48483,-0.00086,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,null
+bland_altman,3,0.47254,-0.00125,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,null
+bland_altman,4,0.45436,-0.00241,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,3,null
+benchmark,0,0.96841,0.0276,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,contaminated
+benchmark,1,0.80186,0.03003,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,contaminated
+benchmark,2,0.65011,0.03052,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,contaminated
+benchmark,3,0.51743,0.0226,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,contaminated
+benchmark,4,0.37111,-0.0034,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,contaminated
+bland_altman,0,0.95587,0.02285,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,contaminated
+bland_altman,1,0.75997,0.02217,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,contaminated
+bland_altman,2,0.60572,0.01795,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,contaminated
+bland_altman,3,0.54427,0.02908,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,contaminated
+bland_altman,4,0.44308,0.0153,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,contaminated
+benchmark,0,0.59253,0.00097,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,null
+benchmark,1,0.45673,-0.00088,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,null
+benchmark,2,0.39679,-0.00326,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,null
+benchmark,3,0.38124,-0.0055,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,null
+benchmark,4,0.35757,-0.00946,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,null
+bland_altman,0,0.58074,0.00068,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,null
+bland_altman,1,0.44118,-0.00166,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,null
+bland_altman,2,0.39278,-0.00383,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,null
+bland_altman,3,0.38751,-0.00563,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,null
+bland_altman,4,0.38265,-0.00769,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,10,null
+benchmark,0,0.98069,0.05707,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,contaminated
+benchmark,1,0.78831,0.0499,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,contaminated
+benchmark,2,0.59569,0.04396,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,contaminated
+benchmark,3,0.44369,0.02645,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,contaminated
+benchmark,4,0.29213,-0.01204,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,contaminated
+bland_altman,0,0.95562,0.04289,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,contaminated
+bland_altman,1,0.70479,0.03235,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,contaminated
+bland_altman,2,0.54803,0.02567,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,contaminated
+bland_altman,3,0.48457,0.03681,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,contaminated
+bland_altman,4,0.40747,0.02761,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,contaminated
+benchmark,0,0.53611,-0.00042,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,null
+benchmark,1,0.37948,-0.00498,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,null
+benchmark,2,0.30599,-0.00804,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,null
+benchmark,3,0.2759,-0.01294,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,null
+benchmark,4,0.27056,-0.01647,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,null
+bland_altman,0,0.51931,-0.0011,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,null
+bland_altman,1,0.36594,-0.00587,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,null
+bland_altman,2,0.30449,-0.00864,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,null
+bland_altman,3,0.28141,-0.01298,3987,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,null
+bland_altman,4,0.29689,-0.01424,3988,Faxonius limosus (alien),Faxonius_limosus_alien,local_only,20,null
+benchmark,0,0.52156,0.00196,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,contaminated
+benchmark,1,0.8377,0.00748,12360,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,contaminated
+benchmark,2,0.44497,-0.00162,3589,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,contaminated
+bland_altman,0,0.50075,0.00051,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,contaminated
+bland_altman,1,0.48483,0.0022,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,contaminated
+bland_altman,2,1.0,0.00933,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,contaminated
+bland_altman,3,1.0,0.00933,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,contaminated
+bland_altman,4,0.53335,0.00232,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,contaminated
+benchmark,0,0.47718,-0.0002,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,null
+benchmark,1,0.82629,0.00036,12360,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,null
+benchmark,2,0.45222,-0.00295,3589,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,null
+bland_altman,0,0.46314,-0.00067,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,null
+bland_altman,1,0.45548,-0.00229,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,null
+bland_altman,2,1.0,0.00136,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,null
+bland_altman,3,1.0,0.00136,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,null
+bland_altman,4,0.52708,-0.00148,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,3,null
+benchmark,0,0.5326,0.00729,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,contaminated
+benchmark,1,0.81796,0.02129,12360,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,contaminated
+benchmark,2,0.33826,-0.00674,3589,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,contaminated
+bland_altman,0,0.4847,0.00195,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,contaminated
+bland_altman,1,0.42538,0.00231,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,contaminated
+bland_altman,2,0.98671,0.02771,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,contaminated
+bland_altman,3,1.0,0.02814,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,contaminated
+bland_altman,4,0.47593,0.00712,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,contaminated
+benchmark,0,0.52608,0.00049,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,null
+benchmark,1,0.8182,0.00064,12360,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,null
+benchmark,2,0.36918,-0.00886,3589,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,null
+bland_altman,0,0.50727,-0.00028,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,null
+bland_altman,1,0.42137,-0.0044,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,null
+bland_altman,2,1.0,0.00254,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,null
+bland_altman,3,1.0,0.00254,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,null
+bland_altman,4,0.46615,-0.00591,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,10,null
+benchmark,0,0.5682,0.01506,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,contaminated
+benchmark,1,0.80218,0.03668,12360,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,contaminated
+benchmark,2,0.27947,-0.01739,3589,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,contaminated
+bland_altman,0,0.49173,0.00254,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,contaminated
+bland_altman,1,0.37597,-0.00115,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,contaminated
+bland_altman,2,0.94783,0.04738,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,contaminated
+bland_altman,3,1.0,0.05077,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,contaminated
+bland_altman,4,0.49097,0.01357,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,contaminated
+benchmark,0,0.57523,0.00127,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,null
+benchmark,1,0.78309,-0.00069,12360,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,null
+benchmark,2,0.28727,-0.01672,3589,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,null
+bland_altman,0,0.55366,0.00027,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,null
+bland_altman,1,0.31377,-0.01018,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,null
+bland_altman,2,0.98821,0.00305,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,null
+bland_altman,3,1.0,0.00325,3987,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,null
+bland_altman,4,0.40572,-0.0123,3988,Faxonius limosus (alien),Faxonius_limosus_alien,upstream_only,20,null
+benchmark,0,0.8666,0.01114,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,contaminated
+benchmark,1,0.74918,0.0133,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,contaminated
+benchmark,2,0.64685,0.0122,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,contaminated
+benchmark,3,0.56709,0.00853,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,contaminated
+benchmark,4,0.45812,-0.0007,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,contaminated
+bland_altman,0,0.84955,0.00866,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,contaminated
+bland_altman,1,0.7236,0.01035,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,contaminated
+bland_altman,2,0.63782,0.01098,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,contaminated
+bland_altman,3,0.58214,0.01136,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,contaminated
+bland_altman,4,0.49473,0.00312,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,contaminated
+benchmark,0,0.44609,-0.00087,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,null
+benchmark,1,0.50288,-0.00046,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,null
+benchmark,2,0.47128,-0.00072,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,null
+benchmark,3,0.46601,-0.0011,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,null
+benchmark,4,0.45361,-0.00307,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,null
+bland_altman,0,0.4318,-0.00119,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,null
+bland_altman,1,0.4931,-0.00099,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,null
+bland_altman,2,0.46351,-0.00133,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,null
+bland_altman,3,0.47053,-0.00145,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,null
+bland_altman,4,0.48094,-0.00127,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,3,null
+benchmark,0,0.95737,0.0327,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,contaminated
+benchmark,1,0.85428,0.03772,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,contaminated
+benchmark,2,0.68473,0.03094,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,contaminated
+benchmark,3,0.5533,0.0196,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,contaminated
+benchmark,4,0.37462,-0.00424,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,contaminated
+bland_altman,0,0.93957,0.02436,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,contaminated
+bland_altman,1,0.80186,0.02438,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,contaminated
+bland_altman,2,0.6609,0.0262,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,contaminated
+bland_altman,3,0.58866,0.03366,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,contaminated
+bland_altman,4,0.4333,0.00813,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,contaminated
+benchmark,0,0.46439,-0.00077,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,null
+benchmark,1,0.45097,-0.00155,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,null
+benchmark,2,0.42187,-0.00283,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,null
+benchmark,3,0.39528,-0.00511,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,null
+benchmark,4,0.39193,-0.00784,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,null
+bland_altman,0,0.44659,-0.00129,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,null
+bland_altman,1,0.44068,-0.00221,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,null
+bland_altman,2,0.41284,-0.00343,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,null
+bland_altman,3,0.40456,-0.00528,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,null
+bland_altman,4,0.41976,-0.00589,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,10,null
+benchmark,0,0.97844,0.05917,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,contaminated
+benchmark,1,0.86305,0.06111,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,contaminated
+benchmark,2,0.68322,0.04687,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,contaminated
+benchmark,3,0.49887,0.02553,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,contaminated
+benchmark,4,0.29789,-0.01159,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,contaminated
+bland_altman,0,0.95311,0.04098,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,contaminated
+bland_altman,1,0.79358,0.03585,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,contaminated
+bland_altman,2,0.62503,0.03668,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,contaminated
+bland_altman,3,0.56132,0.05342,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,contaminated
+bland_altman,4,0.38842,0.01416,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,contaminated
+benchmark,0,0.34077,-0.00372,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,null
+benchmark,1,0.40983,-0.00385,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,null
+benchmark,2,0.36418,-0.00595,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,null
+benchmark,3,0.308,-0.01108,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,null
+benchmark,4,0.29438,-0.01464,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,null
+bland_altman,0,0.31921,-0.00458,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,null
+bland_altman,1,0.39779,-0.00454,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,null
+bland_altman,2,0.36318,-0.00682,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,null
+bland_altman,3,0.31703,-0.01088,3987,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,null
+bland_altman,4,0.31996,-0.01242,3988,Faxonius limosus (alien),Faxonius_limosus_alien,combined,20,null
+benchmark,0,0.98578,0.01495,2250,Astacus astacus,Astacus_astacus,local_only,3,contaminated
+benchmark,1,0.97288,0.02108,2249,Astacus astacus,Astacus_astacus,local_only,3,contaminated
+benchmark,2,0.93642,0.02663,2249,Astacus astacus,Astacus_astacus,local_only,3,contaminated
+benchmark,3,0.68386,0.01331,2249,Astacus astacus,Astacus_astacus,local_only,3,contaminated
+benchmark,4,0.44909,-0.00053,2249,Astacus astacus,Astacus_astacus,local_only,3,contaminated
+bland_altman,0,0.98,0.01302,2250,Astacus astacus,Astacus_astacus,local_only,3,contaminated
+bland_altman,1,0.97377,0.01968,2249,Astacus astacus,Astacus_astacus,local_only,3,contaminated
+bland_altman,2,0.93197,0.026,2249,Astacus astacus,Astacus_astacus,local_only,3,contaminated
+bland_altman,3,0.66563,0.01413,2249,Astacus astacus,Astacus_astacus,local_only,3,contaminated
+bland_altman,4,0.47666,0.0026,2249,Astacus astacus,Astacus_astacus,local_only,3,contaminated
+benchmark,0,0.54533,0.00029,2250,Astacus astacus,Astacus_astacus,local_only,3,null
+benchmark,1,0.52112,0.00018,2249,Astacus astacus,Astacus_astacus,local_only,3,null
+benchmark,2,0.54024,0.0001,2249,Astacus astacus,Astacus_astacus,local_only,3,null
+benchmark,3,0.43753,-0.00187,2249,Astacus astacus,Astacus_astacus,local_only,3,null
+benchmark,4,0.42775,-0.0046,2249,Astacus astacus,Astacus_astacus,local_only,3,null
+bland_altman,0,0.52578,8e-05,2250,Astacus astacus,Astacus_astacus,local_only,3,null
+bland_altman,1,0.52868,0.00021,2249,Astacus astacus,Astacus_astacus,local_only,3,null
+bland_altman,2,0.5398,-0.0001,2249,Astacus astacus,Astacus_astacus,local_only,3,null
+bland_altman,3,0.43353,-0.00246,2249,Astacus astacus,Astacus_astacus,local_only,3,null
+bland_altman,4,0.4442,-0.00364,2249,Astacus astacus,Astacus_astacus,local_only,3,null
+benchmark,0,0.99733,0.06006,2250,Astacus astacus,Astacus_astacus,local_only,10,contaminated
+benchmark,1,0.99111,0.07409,2249,Astacus astacus,Astacus_astacus,local_only,10,contaminated
+benchmark,2,0.97777,0.0815,2249,Astacus astacus,Astacus_astacus,local_only,10,contaminated
+benchmark,3,0.66607,0.03058,2249,Astacus astacus,Astacus_astacus,local_only,10,contaminated
+benchmark,4,0.31214,-0.01086,2249,Astacus astacus,Astacus_astacus,local_only,10,contaminated
+bland_altman,0,0.99156,0.0475,2250,Astacus astacus,Astacus_astacus,local_only,10,contaminated
+bland_altman,1,0.992,0.06988,2249,Astacus astacus,Astacus_astacus,local_only,10,contaminated
+bland_altman,2,0.97065,0.08208,2249,Astacus astacus,Astacus_astacus,local_only,10,contaminated
+bland_altman,3,0.61983,0.03659,2249,Astacus astacus,Astacus_astacus,local_only,10,contaminated
+bland_altman,4,0.37039,-0.00068,2249,Astacus astacus,Astacus_astacus,local_only,10,contaminated
+benchmark,0,0.50489,0.00011,2250,Astacus astacus,Astacus_astacus,local_only,10,null
+benchmark,1,0.41218,-0.0006,2249,Astacus astacus,Astacus_astacus,local_only,10,null
+benchmark,2,0.4104,-0.00208,2249,Astacus astacus,Astacus_astacus,local_only,10,null
+benchmark,3,0.33526,-0.00644,2249,Astacus astacus,Astacus_astacus,local_only,10,null
+benchmark,4,0.34104,-0.01053,2249,Astacus astacus,Astacus_astacus,local_only,10,null
+bland_altman,0,0.48578,-0.00012,2250,Astacus astacus,Astacus_astacus,local_only,10,null
+bland_altman,1,0.41441,-0.00071,2249,Astacus astacus,Astacus_astacus,local_only,10,null
+bland_altman,2,0.41307,-0.00232,2249,Astacus astacus,Astacus_astacus,local_only,10,null
+bland_altman,3,0.3317,-0.00702,2249,Astacus astacus,Astacus_astacus,local_only,10,null
+bland_altman,4,0.35883,-0.00937,2249,Astacus astacus,Astacus_astacus,local_only,10,null
+benchmark,0,0.99689,0.11157,2250,Astacus astacus,Astacus_astacus,local_only,20,contaminated
+benchmark,1,0.996,0.13417,2249,Astacus astacus,Astacus_astacus,local_only,20,contaminated
+benchmark,2,0.98399,0.1344,2249,Astacus astacus,Astacus_astacus,local_only,20,contaminated
+benchmark,3,0.67096,0.04942,2249,Astacus astacus,Astacus_astacus,local_only,20,contaminated
+benchmark,4,0.27434,-0.01723,2249,Astacus astacus,Astacus_astacus,local_only,20,contaminated
+bland_altman,0,0.992,0.08233,2250,Astacus astacus,Astacus_astacus,local_only,20,contaminated
+bland_altman,1,0.99289,0.12541,2249,Astacus astacus,Astacus_astacus,local_only,20,contaminated
+bland_altman,2,0.97199,0.14017,2249,Astacus astacus,Astacus_astacus,local_only,20,contaminated
+bland_altman,3,0.60071,0.06041,2249,Astacus astacus,Astacus_astacus,local_only,20,contaminated
+bland_altman,4,0.36461,0.00403,2249,Astacus astacus,Astacus_astacus,local_only,20,contaminated
+benchmark,0,0.79067,0.00282,2250,Astacus astacus,Astacus_astacus,local_only,20,null
+benchmark,1,0.73722,0.00329,2249,Astacus astacus,Astacus_astacus,local_only,20,null
+benchmark,2,0.58782,0.00105,2249,Astacus astacus,Astacus_astacus,local_only,20,null
+benchmark,3,0.32237,-0.00739,2249,Astacus astacus,Astacus_astacus,local_only,20,null
+benchmark,4,0.27123,-0.01704,2249,Astacus astacus,Astacus_astacus,local_only,20,null
+bland_altman,0,0.77289,0.00253,2250,Astacus astacus,Astacus_astacus,local_only,20,null
+bland_altman,1,0.73766,0.00309,2249,Astacus astacus,Astacus_astacus,local_only,20,null
+bland_altman,2,0.58559,0.0007,2249,Astacus astacus,Astacus_astacus,local_only,20,null
+bland_altman,3,0.32325,-0.00798,2249,Astacus astacus,Astacus_astacus,local_only,20,null
+bland_altman,4,0.28991,-0.01561,2249,Astacus astacus,Astacus_astacus,local_only,20,null
+benchmark,0,0.95511,0.01105,2250,Astacus astacus,Astacus_astacus,upstream_only,3,contaminated
+benchmark,1,0.9379,0.01014,6779,Astacus astacus,Astacus_astacus,upstream_only,3,contaminated
+benchmark,2,0.42219,-3e-05,2217,Astacus astacus,Astacus_astacus,upstream_only,3,contaminated
+bland_altman,0,0.952,0.00948,2250,Astacus astacus,Astacus_astacus,upstream_only,3,contaminated
+bland_altman,1,0.80347,0.01135,2249,Astacus astacus,Astacus_astacus,upstream_only,3,contaminated
+bland_altman,2,1.0,0.00941,2249,Astacus astacus,Astacus_astacus,upstream_only,3,contaminated
+bland_altman,3,1.0,0.00941,2249,Astacus astacus,Astacus_astacus,upstream_only,3,contaminated
+bland_altman,4,0.44286,0.00192,2249,Astacus astacus,Astacus_astacus,upstream_only,3,contaminated
+benchmark,0,0.51156,2e-05,2250,Astacus astacus,Astacus_astacus,upstream_only,3,null
+benchmark,1,0.12745,-0.0002,6779,Astacus astacus,Astacus_astacus,upstream_only,3,null
+benchmark,2,0.43302,-0.00291,2217,Astacus astacus,Astacus_astacus,upstream_only,3,null
+bland_altman,0,0.50711,-8e-05,2250,Astacus astacus,Astacus_astacus,upstream_only,3,null
+bland_altman,1,0.37795,-0.00062,2249,Astacus astacus,Astacus_astacus,upstream_only,3,null
+bland_altman,2,0.0,-0.00018,2249,Astacus astacus,Astacus_astacus,upstream_only,3,null
+bland_altman,3,0.0,-0.00018,2249,Astacus astacus,Astacus_astacus,upstream_only,3,null
+bland_altman,4,0.43753,-0.00237,2249,Astacus astacus,Astacus_astacus,upstream_only,3,null
+benchmark,0,0.99156,0.04859,2250,Astacus astacus,Astacus_astacus,upstream_only,10,contaminated
+benchmark,1,0.95073,0.03353,6779,Astacus astacus,Astacus_astacus,upstream_only,10,contaminated
+benchmark,2,0.36581,-0.00177,2217,Astacus astacus,Astacus_astacus,upstream_only,10,contaminated
+bland_altman,0,0.98844,0.03874,2250,Astacus astacus,Astacus_astacus,upstream_only,10,contaminated
+bland_altman,1,0.81103,0.04084,2249,Astacus astacus,Astacus_astacus,upstream_only,10,contaminated
+bland_altman,2,1.0,0.0316,2249,Astacus astacus,Astacus_astacus,upstream_only,10,contaminated
+bland_altman,3,1.0,0.0316,2249,Astacus astacus,Astacus_astacus,upstream_only,10,contaminated
+bland_altman,4,0.41841,0.00513,2249,Astacus astacus,Astacus_astacus,upstream_only,10,contaminated
+benchmark,0,0.32356,-0.00114,2250,Astacus astacus,Astacus_astacus,upstream_only,10,null
+benchmark,1,0.82416,0.00031,6779,Astacus astacus,Astacus_astacus,upstream_only,10,null
+benchmark,2,0.35634,-0.00852,2217,Astacus astacus,Astacus_astacus,upstream_only,10,null
+bland_altman,0,0.32089,-0.00121,2250,Astacus astacus,Astacus_astacus,upstream_only,10,null
+bland_altman,1,0.4562,-0.00309,2249,Astacus astacus,Astacus_astacus,upstream_only,10,null
+bland_altman,2,1.0,0.0017,2249,Astacus astacus,Astacus_astacus,upstream_only,10,null
+bland_altman,3,1.0,0.0017,2249,Astacus astacus,Astacus_astacus,upstream_only,10,null
+bland_altman,4,0.38195,-0.00771,2249,Astacus astacus,Astacus_astacus,upstream_only,10,null
+benchmark,0,0.99022,0.08243,2250,Astacus astacus,Astacus_astacus,upstream_only,20,contaminated
+benchmark,1,0.95132,0.06084,6779,Astacus astacus,Astacus_astacus,upstream_only,20,contaminated
+benchmark,2,0.34281,-0.00338,2217,Astacus astacus,Astacus_astacus,upstream_only,20,contaminated
+bland_altman,0,0.98622,0.06571,2250,Astacus astacus,Astacus_astacus,upstream_only,20,contaminated
+bland_altman,1,0.78435,0.06563,2249,Astacus astacus,Astacus_astacus,upstream_only,20,contaminated
+bland_altman,2,1.0,0.0591,2249,Astacus astacus,Astacus_astacus,upstream_only,20,contaminated
+bland_altman,3,1.0,0.0591,2249,Astacus astacus,Astacus_astacus,upstream_only,20,contaminated
+bland_altman,4,0.42508,0.01295,2249,Astacus astacus,Astacus_astacus,upstream_only,20,contaminated
+benchmark,0,0.77289,0.00223,2250,Astacus astacus,Astacus_astacus,upstream_only,20,null
+benchmark,1,0.87756,0.00507,6779,Astacus astacus,Astacus_astacus,upstream_only,20,null
+benchmark,2,0.29815,-0.01446,2217,Astacus astacus,Astacus_astacus,upstream_only,20,null
+bland_altman,0,0.76578,0.00207,2250,Astacus astacus,Astacus_astacus,upstream_only,20,null
+bland_altman,1,0.61227,-0.00041,2249,Astacus astacus,Astacus_astacus,upstream_only,20,null
+bland_altman,2,1.0,0.00731,2249,Astacus astacus,Astacus_astacus,upstream_only,20,null
+bland_altman,3,1.0,0.00731,2249,Astacus astacus,Astacus_astacus,upstream_only,20,null
+bland_altman,4,0.33393,-0.01303,2249,Astacus astacus,Astacus_astacus,upstream_only,20,null
+benchmark,0,0.95156,0.01103,2250,Astacus astacus,Astacus_astacus,combined,3,contaminated
+benchmark,1,0.96888,0.01934,2249,Astacus astacus,Astacus_astacus,combined,3,contaminated
+benchmark,2,0.88573,0.01649,2249,Astacus astacus,Astacus_astacus,combined,3,contaminated
+benchmark,3,0.65096,0.01053,2249,Astacus astacus,Astacus_astacus,combined,3,contaminated
+benchmark,4,0.48244,0.00138,2249,Astacus astacus,Astacus_astacus,combined,3,contaminated
+bland_altman,0,0.94978,0.00983,2250,Astacus astacus,Astacus_astacus,combined,3,contaminated
+bland_altman,1,0.96221,0.01737,2249,Astacus astacus,Astacus_astacus,combined,3,contaminated
+bland_altman,2,0.86972,0.01479,2249,Astacus astacus,Astacus_astacus,combined,3,contaminated
+bland_altman,3,0.64518,0.01097,2249,Astacus astacus,Astacus_astacus,combined,3,contaminated
+bland_altman,4,0.51267,0.0058,2249,Astacus astacus,Astacus_astacus,combined,3,contaminated
+benchmark,0,0.50356,2e-05,2250,Astacus astacus,Astacus_astacus,combined,3,null
+benchmark,1,0.54602,0.00031,2249,Astacus astacus,Astacus_astacus,combined,3,null
+benchmark,2,0.53802,1e-05,2249,Astacus astacus,Astacus_astacus,combined,3,null
+benchmark,3,0.46154,-0.00124,2249,Astacus astacus,Astacus_astacus,combined,3,null
+benchmark,4,0.41396,-0.00502,2249,Astacus astacus,Astacus_astacus,combined,3,null
+bland_altman,0,0.496,-8e-05,2250,Astacus astacus,Astacus_astacus,combined,3,null
+bland_altman,1,0.54246,0.00022,2249,Astacus astacus,Astacus_astacus,combined,3,null
+bland_altman,2,0.53357,-0.0004,2249,Astacus astacus,Astacus_astacus,combined,3,null
+bland_altman,3,0.45709,-0.00183,2249,Astacus astacus,Astacus_astacus,combined,3,null
+bland_altman,4,0.43397,-0.00384,2249,Astacus astacus,Astacus_astacus,combined,3,null
+benchmark,0,0.99111,0.04438,2250,Astacus astacus,Astacus_astacus,combined,10,contaminated
+benchmark,1,0.99778,0.07024,2249,Astacus astacus,Astacus_astacus,combined,10,contaminated
+benchmark,2,0.95198,0.05648,2249,Astacus astacus,Astacus_astacus,combined,10,contaminated
+benchmark,3,0.65229,0.02499,2249,Astacus astacus,Astacus_astacus,combined,10,contaminated
+benchmark,4,0.39707,-0.00143,2249,Astacus astacus,Astacus_astacus,combined,10,contaminated
+bland_altman,0,0.99022,0.03776,2250,Astacus astacus,Astacus_astacus,combined,10,contaminated
+bland_altman,1,0.99466,0.06206,2249,Astacus astacus,Astacus_astacus,combined,10,contaminated
+bland_altman,2,0.90396,0.04999,2249,Astacus astacus,Astacus_astacus,combined,10,contaminated
+bland_altman,3,0.64873,0.03402,2249,Astacus astacus,Astacus_astacus,combined,10,contaminated
+bland_altman,4,0.45265,0.01085,2249,Astacus astacus,Astacus_astacus,combined,10,contaminated
+benchmark,0,0.42844,-0.00037,2250,Astacus astacus,Astacus_astacus,combined,10,null
+benchmark,1,0.52779,0.00058,2249,Astacus astacus,Astacus_astacus,combined,10,null
+benchmark,2,0.37617,-0.00194,2249,Astacus astacus,Astacus_astacus,combined,10,null
+benchmark,3,0.33659,-0.00488,2249,Astacus astacus,Astacus_astacus,combined,10,null
+benchmark,4,0.31258,-0.01241,2249,Astacus astacus,Astacus_astacus,combined,10,null
+bland_altman,0,0.41689,-0.00057,2250,Astacus astacus,Astacus_astacus,combined,10,null
+bland_altman,1,0.52068,0.00031,2249,Astacus astacus,Astacus_astacus,combined,10,null
+bland_altman,2,0.37795,-0.00215,2249,Astacus astacus,Astacus_astacus,combined,10,null
+bland_altman,3,0.32904,-0.00603,2249,Astacus astacus,Astacus_astacus,combined,10,null
+bland_altman,4,0.33704,-0.01059,2249,Astacus astacus,Astacus_astacus,combined,10,null
+benchmark,0,0.99067,0.08033,2250,Astacus astacus,Astacus_astacus,combined,20,contaminated
+benchmark,1,0.99778,0.12267,2249,Astacus astacus,Astacus_astacus,combined,20,contaminated
+benchmark,2,0.96754,0.09945,2249,Astacus astacus,Astacus_astacus,combined,20,contaminated
+benchmark,3,0.69053,0.04437,2249,Astacus astacus,Astacus_astacus,combined,20,contaminated
+benchmark,4,0.36727,-0.00203,2249,Astacus astacus,Astacus_astacus,combined,20,contaminated
+bland_altman,0,0.98889,0.06425,2250,Astacus astacus,Astacus_astacus,combined,20,contaminated
+bland_altman,1,0.99244,0.1038,2249,Astacus astacus,Astacus_astacus,combined,20,contaminated
+bland_altman,2,0.89195,0.08843,2249,Astacus astacus,Astacus_astacus,combined,20,contaminated
+bland_altman,3,0.69008,0.06661,2249,Astacus astacus,Astacus_astacus,combined,20,contaminated
+bland_altman,4,0.45042,0.02171,2249,Astacus astacus,Astacus_astacus,combined,20,contaminated
+benchmark,0,0.67422,0.0021,2250,Astacus astacus,Astacus_astacus,combined,20,null
+benchmark,1,0.70876,0.0037,2249,Astacus astacus,Astacus_astacus,combined,20,null
+benchmark,2,0.52157,0.00015,2249,Astacus astacus,Astacus_astacus,combined,20,null
+benchmark,3,0.36772,-0.00529,2249,Astacus astacus,Astacus_astacus,combined,20,null
+benchmark,4,0.261,-0.01834,2249,Astacus astacus,Astacus_astacus,combined,20,null
+bland_altman,0,0.65733,0.00166,2250,Astacus astacus,Astacus_astacus,combined,20,null
+bland_altman,1,0.70565,0.00356,2249,Astacus astacus,Astacus_astacus,combined,20,null
+bland_altman,2,0.51979,-0.0002,2249,Astacus astacus,Astacus_astacus,combined,20,null
+bland_altman,3,0.36727,-0.00636,2249,Astacus astacus,Astacus_astacus,combined,20,null
+bland_altman,4,0.28324,-0.01634,2249,Astacus astacus,Astacus_astacus,combined,20,null
+benchmark,0,0.79922,0.00121,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,contaminated
+benchmark,1,0.83256,0.00217,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,contaminated
+benchmark,2,0.84446,0.00309,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,contaminated
+benchmark,3,0.8279,0.00424,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,contaminated
+benchmark,4,0.58722,0.00445,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,contaminated
+bland_altman,0,0.78862,0.0011,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,contaminated
+bland_altman,1,0.83437,0.00205,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,contaminated
+bland_altman,2,0.84576,0.00301,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,contaminated
+bland_altman,3,0.83049,0.0042,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,contaminated
+bland_altman,4,0.59213,0.0048,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,contaminated
+benchmark,0,0.55653,0.00042,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,null
+benchmark,1,0.48137,0.00023,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,null
+benchmark,2,0.49146,0.0004,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,null
+benchmark,3,0.53131,0.0006,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,null
+benchmark,4,0.51061,0.00094,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,null
+bland_altman,0,0.5423,0.0003,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,null
+bland_altman,1,0.48214,0.00023,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,null
+bland_altman,2,0.49405,0.00033,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,null
+bland_altman,3,0.53597,0.00058,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,null
+bland_altman,4,0.51682,0.00114,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,3,null
+benchmark,0,0.86831,0.00274,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,contaminated
+benchmark,1,0.92883,0.00562,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,contaminated
+benchmark,2,0.92754,0.00797,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,contaminated
+benchmark,3,0.83644,0.00847,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,contaminated
+benchmark,4,0.52899,0.00441,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,contaminated
+bland_altman,0,0.85899,0.00256,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,contaminated
+bland_altman,1,0.93194,0.00521,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,contaminated
+bland_altman,2,0.92547,0.0075,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,contaminated
+bland_altman,3,0.83489,0.00793,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,contaminated
+bland_altman,4,0.53882,0.00601,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,contaminated
+benchmark,0,0.66339,0.00107,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,null
+benchmark,1,0.56263,0.00067,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,null
+benchmark,2,0.43789,-0.0,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,null
+benchmark,3,0.34343,-0.0016,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,null
+benchmark,4,0.37241,-0.00378,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,null
+bland_altman,0,0.64528,0.00091,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,null
+bland_altman,1,0.56392,0.00068,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,null
+bland_altman,2,0.44125,-9e-05,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,null
+bland_altman,3,0.34964,-0.0017,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,null
+bland_altman,4,0.37966,-0.00343,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,10,null
+benchmark,0,0.889,0.00418,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,contaminated
+benchmark,1,0.93944,0.00854,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,contaminated
+benchmark,2,0.93996,0.01221,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,contaminated
+benchmark,3,0.89156,0.01296,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,contaminated
+benchmark,4,0.5264,0.00699,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,contaminated
+bland_altman,0,0.87684,0.00385,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,contaminated
+bland_altman,1,0.93866,0.00766,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,contaminated
+bland_altman,2,0.94358,0.01132,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,contaminated
+bland_altman,3,0.88794,0.01261,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,contaminated
+bland_altman,4,0.53934,0.00945,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,contaminated
+benchmark,0,0.40414,-0.00027,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,null
+benchmark,1,0.28131,-0.00168,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,null
+benchmark,2,0.20626,-0.00356,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,null
+benchmark,3,0.21998,-0.00623,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,null
+benchmark,4,0.2663,-0.01286,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,null
+bland_altman,0,0.37568,-0.00062,3865,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,null
+bland_altman,1,0.28804,-0.00174,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,null
+bland_altman,2,0.20885,-0.00372,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,null
+bland_altman,3,0.23085,-0.00642,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,null
+bland_altman,4,0.27459,-0.01211,3864,Procambarus clarkii (native),Procambarus_clarkii_native,local_only,20,null
+benchmark,0,0.34075,-0.00026,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,contaminated
+benchmark,1,0.44306,-0.00012,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,contaminated
+benchmark,2,0.54322,0.00027,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,contaminated
+benchmark,3,0.09933,-0.00029,7027,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,contaminated
+benchmark,4,0.50357,0.00057,701,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,contaminated
+bland_altman,0,0.32652,-0.00036,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,contaminated
+bland_altman,1,0.4529,-0.00023,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,contaminated
+bland_altman,2,0.54167,0.00015,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,contaminated
+bland_altman,3,0.18375,0.00015,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,contaminated
+bland_altman,4,0.0942,-0.00024,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,contaminated
+benchmark,0,0.32497,-0.00061,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,null
+benchmark,1,0.38535,-0.00201,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,null
+benchmark,2,0.31289,-0.00756,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,null
+benchmark,3,0.08567,-0.00186,7027,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,null
+benchmark,4,0.45078,-0.00459,701,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,null
+bland_altman,0,0.3053,-0.00081,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,null
+bland_altman,1,0.397,-0.00292,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,null
+bland_altman,2,0.31056,-0.00801,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,null
+bland_altman,3,0.1633,-0.00169,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,null
+bland_altman,4,0.08463,-0.00095,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,3,null
+benchmark,0,0.5066,0.00049,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,contaminated
+benchmark,1,0.34006,-0.00044,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,contaminated
+benchmark,2,0.51708,-0.00213,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,contaminated
+benchmark,3,0.10417,-0.00197,7027,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,contaminated
+benchmark,4,0.51355,0.00017,701,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,contaminated
+bland_altman,0,0.48383,-7e-05,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,contaminated
+bland_altman,1,0.34731,-0.0018,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,contaminated
+bland_altman,2,0.51605,-0.00286,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,contaminated
+bland_altman,3,0.19902,0.00059,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,contaminated
+bland_altman,4,0.10016,-0.0015,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,contaminated
+benchmark,0,0.35627,-0.00036,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,null
+benchmark,1,0.41822,-0.0013,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,null
+benchmark,2,0.33411,-0.007,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,null
+benchmark,3,0.07357,-0.00296,7027,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,null
+benchmark,4,0.39087,-0.00966,701,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,null
+bland_altman,0,0.3379,-0.00056,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,null
+bland_altman,1,0.4265,-0.00224,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,null
+bland_altman,2,0.33514,-0.00743,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,null
+bland_altman,3,0.14001,-0.00322,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,null
+bland_altman,4,0.07376,-0.00233,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,10,null
+benchmark,0,0.4445,-8e-05,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,contaminated
+benchmark,1,0.29037,-0.00207,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,contaminated
+benchmark,2,0.67935,-0.00069,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,contaminated
+benchmark,3,0.91846,0.00113,7027,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,contaminated
+benchmark,4,0.54494,0.00381,701,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,contaminated
+bland_altman,0,0.4207,-0.00071,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,contaminated
+bland_altman,1,0.2971,-0.00348,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,contaminated
+bland_altman,2,0.67676,-0.00212,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,contaminated
+bland_altman,3,0.86646,0.00433,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,contaminated
+bland_altman,4,0.92236,0.0019,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,contaminated
+benchmark,0,0.26184,-0.00086,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,null
+benchmark,1,0.19177,-0.00359,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,null
+benchmark,2,0.21713,-0.01043,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,null
+benchmark,3,0.0555,-0.00633,7027,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,null
+benchmark,4,0.28245,-0.01812,701,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,null
+bland_altman,0,0.24554,-0.00109,3865,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,null
+bland_altman,1,0.2029,-0.00453,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,null
+bland_altman,2,0.21532,-0.01092,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,null
+bland_altman,3,0.10714,-0.00714,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,null
+bland_altman,4,0.05202,-0.00601,3864,Procambarus clarkii (native),Procambarus_clarkii_native,upstream_only,20,null
+benchmark,0,0.689,0.00121,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,contaminated
+benchmark,1,0.78235,0.00198,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,contaminated
+benchmark,2,0.76346,0.00175,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,contaminated
+benchmark,3,0.6087,0.00142,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,contaminated
+benchmark,4,0.52899,0.00245,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,contaminated
+bland_altman,0,0.6784,0.00096,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,contaminated
+bland_altman,1,0.7795,0.00187,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,contaminated
+bland_altman,2,0.76294,0.00172,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,contaminated
+bland_altman,3,0.61154,0.0013,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,contaminated
+bland_altman,4,0.54011,0.00296,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,contaminated
+benchmark,0,0.56973,0.00029,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,null
+benchmark,1,0.56884,0.00022,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,null
+benchmark,2,0.49327,-0.00011,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,null
+benchmark,3,0.41693,-0.00045,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,null
+benchmark,4,0.44462,-0.00172,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,null
+bland_altman,0,0.55964,0.00019,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,null
+bland_altman,1,0.56315,0.00012,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,null
+bland_altman,2,0.49431,-0.00014,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,null
+bland_altman,3,0.42236,-0.00049,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,null
+bland_altman,4,0.45393,-0.00144,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,3,null
+benchmark,0,0.58473,0.00096,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,contaminated
+benchmark,1,0.77536,0.00429,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,contaminated
+benchmark,2,0.80849,0.00405,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,contaminated
+benchmark,3,0.58696,0.00332,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,contaminated
+benchmark,4,0.53157,0.00546,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,contaminated
+bland_altman,0,0.56197,0.0003,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,contaminated
+bland_altman,1,0.77148,0.00329,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,contaminated
+bland_altman,2,0.80461,0.00404,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,contaminated
+bland_altman,3,0.59653,0.00307,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,contaminated
+bland_altman,4,0.55254,0.00738,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,contaminated
+benchmark,0,0.42329,-0.00039,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,null
+benchmark,1,0.46739,-0.00079,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,null
+benchmark,2,0.36206,-0.00129,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,null
+benchmark,3,0.26475,-0.00266,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,null
+benchmark,4,0.32505,-0.00661,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,null
+bland_altman,0,0.40052,-0.00071,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,null
+bland_altman,1,0.46687,-0.00092,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,null
+bland_altman,2,0.36672,-0.00128,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,null
+bland_altman,3,0.27277,-0.00269,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,null
+bland_altman,4,0.33566,-0.00613,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,10,null
+benchmark,0,0.63467,0.00235,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,contaminated
+benchmark,1,0.80771,0.00761,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,contaminated
+benchmark,2,0.85197,0.00722,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,contaminated
+benchmark,3,0.63509,0.00624,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,contaminated
+benchmark,4,0.57039,0.01298,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,contaminated
+bland_altman,0,0.60466,0.00131,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,contaminated
+bland_altman,1,0.8103,0.00593,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,contaminated
+bland_altman,2,0.84343,0.00681,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,contaminated
+bland_altman,3,0.63872,0.00526,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,contaminated
+bland_altman,4,0.60274,0.01709,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,contaminated
+benchmark,0,0.35705,-0.00126,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,null
+benchmark,1,0.32997,-0.00226,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,null
+benchmark,2,0.18452,-0.0031,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,null
+benchmark,3,0.19255,-0.00448,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,null
+benchmark,4,0.25078,-0.01318,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,null
+bland_altman,0,0.33868,-0.00156,3865,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,null
+bland_altman,1,0.32531,-0.00257,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,null
+bland_altman,2,0.18996,-0.00313,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,null
+bland_altman,3,0.19695,-0.00459,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,null
+bland_altman,4,0.26398,-0.01243,3864,Procambarus clarkii (native),Procambarus_clarkii_native,combined,20,null
+benchmark,0,0.89222,0.01029,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,contaminated
+benchmark,1,0.75186,0.00794,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,contaminated
+benchmark,2,0.62686,0.00555,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,contaminated
+benchmark,3,0.52021,0.00279,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,contaminated
+benchmark,4,0.45771,-0.00178,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,contaminated
+bland_altman,0,0.87851,0.00924,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,contaminated
+bland_altman,1,0.73188,0.00705,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,contaminated
+bland_altman,2,0.61687,0.00421,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,contaminated
+bland_altman,3,0.53392,0.00308,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,contaminated
+bland_altman,4,0.48769,0.00123,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,contaminated
+benchmark,0,0.43391,-0.001,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,null
+benchmark,1,0.40799,-0.00184,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,null
+benchmark,2,0.39707,-0.00261,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,null
+benchmark,3,0.40218,-0.00359,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,null
+benchmark,4,0.42542,-0.00496,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,null
+bland_altman,0,0.4144,-0.00156,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,null
+bland_altman,1,0.39847,-0.00236,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,null
+bland_altman,2,0.39219,-0.00322,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,null
+bland_altman,3,0.40985,-0.00363,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,null
+bland_altman,4,0.45167,-0.00322,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,3,null
+benchmark,0,0.96771,0.02913,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,contaminated
+benchmark,1,0.93355,0.02875,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,contaminated
+benchmark,2,0.82133,0.02317,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,contaminated
+benchmark,3,0.65009,0.01412,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,contaminated
+benchmark,4,0.46375,-0.00046,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,contaminated
+bland_altman,0,0.95889,0.02602,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,contaminated
+bland_altman,1,0.91008,0.025,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,contaminated
+bland_altman,2,0.79856,0.0207,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,contaminated
+bland_altman,3,0.66566,0.01757,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,contaminated
+bland_altman,4,0.50325,0.00543,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,contaminated
+benchmark,0,0.34239,-0.00329,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,null
+benchmark,1,0.38824,-0.00326,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,null
+benchmark,2,0.37872,-0.00426,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,null
+benchmark,3,0.37244,-0.00615,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,null
+benchmark,4,0.38406,-0.00812,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,null
+bland_altman,0,0.32195,-0.00394,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,null
+bland_altman,1,0.37337,-0.00388,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,null
+bland_altman,2,0.37802,-0.00496,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,null
+bland_altman,3,0.37872,-0.00649,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,null
+bland_altman,4,0.4138,-0.00581,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,10,null
+benchmark,0,0.98258,0.06735,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,contaminated
+benchmark,1,0.94888,0.05063,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,contaminated
+benchmark,2,0.83225,0.03713,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,contaminated
+benchmark,3,0.63964,0.02158,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,contaminated
+benchmark,4,0.38801,-0.00595,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,contaminated
+bland_altman,0,0.97096,0.05377,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,contaminated
+bland_altman,1,0.91125,0.04368,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,contaminated
+bland_altman,2,0.79902,0.03601,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,contaminated
+bland_altman,3,0.66612,0.0315,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,contaminated
+bland_altman,4,0.44401,0.00579,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,contaminated
+benchmark,0,0.23693,-0.00575,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,null
+benchmark,1,0.27509,-0.00693,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,null
+benchmark,2,0.25836,-0.00932,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,null
+benchmark,3,0.26603,-0.01259,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,null
+benchmark,4,0.31087,-0.01365,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,null
+bland_altman,0,0.21719,-0.00658,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,null
+bland_altman,1,0.2658,-0.00774,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,null
+bland_altman,2,0.25395,-0.01017,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,null
+bland_altman,3,0.27323,-0.01291,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,null
+bland_altman,4,0.33713,-0.01084,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,local_only,20,null
+benchmark,0,0.5108,0.00065,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,contaminated
+benchmark,1,0.52579,0.00225,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,contaminated
+benchmark,2,0.88587,0.00237,10558,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,contaminated
+benchmark,3,0.44095,-0.00437,2354,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,contaminated
+bland_altman,0,0.47875,-0.00066,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,contaminated
+bland_altman,1,0.51626,8e-05,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,contaminated
+bland_altman,2,0.73885,0.00169,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,contaminated
+bland_altman,3,1.0,0.00354,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,contaminated
+bland_altman,4,0.71701,0.00167,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,contaminated
+benchmark,0,0.3712,-0.00247,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,null
+benchmark,1,0.39057,-0.00368,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,null
+benchmark,2,0.08903,-0.00321,10558,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,null
+benchmark,3,0.43203,-0.00616,2354,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,null
+bland_altman,0,0.34518,-0.00341,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,null
+bland_altman,1,0.38383,-0.00502,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,null
+bland_altman,2,0.23629,-0.00401,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,null
+bland_altman,3,0.0,-0.00219,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,null
+bland_altman,4,0.25116,-0.00276,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,3,null
+benchmark,0,0.60395,0.00591,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,contaminated
+benchmark,1,0.54066,0.00654,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,contaminated
+benchmark,2,0.88274,0.01372,10558,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,contaminated
+benchmark,3,0.33135,-0.01215,2354,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,contaminated
+bland_altman,0,0.55726,0.00256,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,contaminated
+bland_altman,1,0.52742,0.0031,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,contaminated
+bland_altman,2,0.73095,0.01042,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,contaminated
+bland_altman,3,1.0,0.01764,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,contaminated
+bland_altman,4,0.67565,0.00575,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,contaminated
+benchmark,0,0.41347,-0.00262,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,null
+benchmark,1,0.34015,-0.0063,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,null
+benchmark,2,0.86759,0.00056,10558,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,null
+benchmark,3,0.35769,-0.01215,2354,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,null
+bland_altman,0,0.38165,-0.00405,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,null
+bland_altman,1,0.34038,-0.00767,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,null
+bland_altman,2,0.67751,-0.00315,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,null
+bland_altman,3,1.0,0.0035,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,null
+bland_altman,4,0.67797,-0.0028,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,10,null
+benchmark,0,0.59489,0.00932,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,contaminated
+benchmark,1,0.54391,0.01218,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,contaminated
+benchmark,2,0.87734,0.02538,10558,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,contaminated
+benchmark,3,0.28929,-0.02029,2354,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,contaminated
+bland_altman,0,0.52311,0.00241,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,contaminated
+bland_altman,1,0.5309,0.00496,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,contaminated
+bland_altman,2,0.72026,0.02052,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,contaminated
+bland_altman,3,1.0,0.03173,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,contaminated
+bland_altman,4,0.67495,0.01302,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,contaminated
+benchmark,0,0.27154,-0.00698,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,null
+benchmark,1,0.29066,-0.0103,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,null
+benchmark,2,0.85565,-0.0027,10558,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,null
+benchmark,3,0.2774,-0.01955,2354,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,null
+bland_altman,0,0.24158,-0.00857,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,null
+bland_altman,1,0.29205,-0.01154,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,null
+bland_altman,2,0.63755,-0.00788,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,null
+bland_altman,3,1.0,0.0009,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,null
+bland_altman,4,0.64173,-0.00749,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,upstream_only,20,null
+benchmark,0,0.7993,0.00766,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,contaminated
+benchmark,1,0.72444,0.00671,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,contaminated
+benchmark,2,0.64847,0.00668,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,contaminated
+benchmark,3,0.54089,0.00354,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,contaminated
+benchmark,4,0.44958,-0.00319,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,contaminated
+bland_altman,0,0.77677,0.00641,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,contaminated
+bland_altman,1,0.70632,0.00548,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,contaminated
+bland_altman,2,0.64475,0.00574,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,contaminated
+bland_altman,3,0.55576,0.00418,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,contaminated
+bland_altman,4,0.47909,-0.00041,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,contaminated
+benchmark,0,0.41951,-0.00106,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,null
+benchmark,1,0.39103,-0.00237,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,null
+benchmark,2,0.38987,-0.00329,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,null
+benchmark,3,0.41473,-0.00366,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,null
+benchmark,4,0.43332,-0.005,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,null
+bland_altman,0,0.39675,-0.00166,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,null
+bland_altman,1,0.38151,-0.003,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,null
+bland_altman,2,0.38708,-0.00372,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,null
+bland_altman,3,0.42286,-0.00391,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,null
+bland_altman,4,0.46027,-0.00309,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,3,null
+benchmark,0,0.93542,0.02144,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,contaminated
+benchmark,1,0.88964,0.02511,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,contaminated
+benchmark,2,0.82667,0.02578,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,contaminated
+benchmark,3,0.68448,0.01867,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,contaminated
+benchmark,4,0.47212,0.00037,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,contaminated
+bland_altman,0,0.91266,0.01856,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,contaminated
+bland_altman,1,0.86547,0.0209,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,contaminated
+bland_altman,2,0.81691,0.02324,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,contaminated
+bland_altman,3,0.70028,0.02204,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,contaminated
+bland_altman,4,0.51301,0.00663,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,contaminated
+benchmark,0,0.42834,-0.00162,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,null
+benchmark,1,0.42286,-0.00247,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,null
+benchmark,2,0.3987,-0.0042,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,null
+benchmark,3,0.38615,-0.00598,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,null
+benchmark,4,0.38336,-0.00868,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,null
+bland_altman,0,0.40093,-0.00249,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,null
+bland_altman,1,0.41125,-0.00332,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,null
+bland_altman,2,0.39475,-0.00486,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,null
+bland_altman,3,0.39847,-0.00604,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,null
+bland_altman,4,0.41403,-0.00624,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,10,null
+benchmark,0,0.97607,0.04948,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,contaminated
+benchmark,1,0.91194,0.04513,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,contaminated
+benchmark,2,0.83434,0.04179,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,contaminated
+benchmark,3,0.68657,0.02947,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,contaminated
+benchmark,4,0.4131,-0.00422,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,contaminated
+bland_altman,0,0.94983,0.03975,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,contaminated
+bland_altman,1,0.87012,0.03626,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,contaminated
+bland_altman,2,0.82551,0.03879,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,contaminated
+bland_altman,3,0.70214,0.03729,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,contaminated
+bland_altman,4,0.47444,0.00957,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,contaminated
+benchmark,0,0.26039,-0.00525,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,null
+benchmark,1,0.30832,-0.00625,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,null
+benchmark,2,0.31018,-0.00827,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,null
+benchmark,3,0.27858,-0.01249,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,null
+benchmark,4,0.30785,-0.01577,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,null
+bland_altman,0,0.23229,-0.0062,4305,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,null
+bland_altman,1,0.29786,-0.00743,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,null
+bland_altman,2,0.30948,-0.00886,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,null
+bland_altman,3,0.28927,-0.01258,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,null
+bland_altman,4,0.33643,-0.01297,4304,Pontastacus leptodactylus (pooled),Pontastacus_leptodactylus_pooled,combined,20,null
+benchmark,0,0.86358,0.00397,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,contaminated
+benchmark,1,0.90638,0.00928,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,contaminated
+benchmark,2,0.83452,0.01471,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,contaminated
+benchmark,3,0.73473,0.01505,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,contaminated
+benchmark,4,0.56442,0.00973,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,contaminated
+bland_altman,0,0.85689,0.00353,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,contaminated
+bland_altman,1,0.90103,0.00826,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,contaminated
+bland_altman,2,0.82783,0.01321,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,contaminated
+bland_altman,3,0.73116,0.01416,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,contaminated
+bland_altman,4,0.58671,0.01357,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,contaminated
+benchmark,0,0.53678,0.00016,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,null
+benchmark,1,0.48596,6e-05,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,null
+benchmark,2,0.52096,0.00057,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,null
+benchmark,3,0.49532,0.00025,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,null
+benchmark,4,0.45698,-0.00262,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,null
+bland_altman,0,0.52385,6e-05,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,null
+bland_altman,1,0.48596,-1e-05,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,null
+bland_altman,2,0.52632,0.00058,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,null
+bland_altman,3,0.49086,-2e-05,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,null
+bland_altman,4,0.46901,-0.00219,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,3,null
+benchmark,0,0.97994,0.01543,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,contaminated
+benchmark,1,0.98796,0.03575,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,contaminated
+benchmark,2,0.9438,0.05066,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,contaminated
+benchmark,3,0.72314,0.04532,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,contaminated
+benchmark,4,0.55016,0.02672,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,contaminated
+bland_altman,0,0.97548,0.01249,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,contaminated
+bland_altman,1,0.98573,0.02894,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,contaminated
+bland_altman,2,0.92061,0.0455,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,contaminated
+bland_altman,3,0.69683,0.04406,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,contaminated
+bland_altman,4,0.60633,0.0429,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,contaminated
+benchmark,0,0.46545,-0.00028,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,null
+benchmark,1,0.46857,-0.00073,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,null
+benchmark,2,0.44425,-0.00184,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,null
+benchmark,3,0.35354,-0.00479,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,null
+benchmark,4,0.37896,-0.00772,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,null
+bland_altman,0,0.44717,-0.0005,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,null
+bland_altman,1,0.46322,-0.00103,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,null
+bland_altman,2,0.45094,-0.00196,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,null
+bland_altman,3,0.35488,-0.00505,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,null
+bland_altman,4,0.39456,-0.00682,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,10,null
+benchmark,0,0.98573,0.03416,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,contaminated
+benchmark,1,0.99198,0.07222,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,contaminated
+benchmark,2,0.95138,0.09355,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,contaminated
+benchmark,3,0.69104,0.0709,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,contaminated
+benchmark,4,0.50825,0.03345,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,contaminated
+bland_altman,0,0.98038,0.02494,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,contaminated
+bland_altman,1,0.98663,0.0528,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,contaminated
+bland_altman,2,0.89206,0.07881,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,contaminated
+bland_altman,3,0.64958,0.0744,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,contaminated
+bland_altman,4,0.61971,0.07332,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,contaminated
+benchmark,0,0.3794,-0.00104,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,null
+benchmark,1,0.42488,-0.00221,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,null
+benchmark,2,0.41347,-0.00464,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,null
+benchmark,3,0.34775,-0.00909,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,null
+benchmark,4,0.28266,-0.01563,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,null
+bland_altman,0,0.35132,-0.00151,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,null
+bland_altman,1,0.41774,-0.00298,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,null
+bland_altman,2,0.42373,-0.00487,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,null
+bland_altman,3,0.35354,-0.00927,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,null
+bland_altman,4,0.30183,-0.01399,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,local_only,20,null
+benchmark,0,0.78466,0.00401,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,contaminated
+benchmark,1,0.90043,0.00623,7191,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,contaminated
+benchmark,2,0.46124,0.00334,1780,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,contaminated
+bland_altman,0,0.77887,0.00319,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,contaminated
+bland_altman,1,0.67633,0.00679,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,contaminated
+bland_altman,2,1.0,0.0057,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,contaminated
+bland_altman,3,1.0,0.0057,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,contaminated
+bland_altman,4,0.5827,0.00525,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,contaminated
+benchmark,0,0.64244,0.00184,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,null
+benchmark,1,0.20679,-0.00412,7191,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,null
+benchmark,2,0.49551,-0.00075,1780,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,null
+bland_altman,0,0.63754,0.00173,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,null
+bland_altman,1,0.64868,0.00274,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,null
+bland_altman,2,0.0,-0.00739,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,null
+bland_altman,3,0.0,-0.00739,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,null
+bland_altman,4,0.41239,-0.00164,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,3,null
+benchmark,0,0.88364,0.01796,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,contaminated
+benchmark,1,0.88833,0.0265,7191,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,contaminated
+benchmark,2,0.41966,0.00909,1780,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,contaminated
+bland_altman,0,0.8716,0.01337,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,contaminated
+bland_altman,1,0.61213,0.01977,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,contaminated
+bland_altman,2,1.0,0.02871,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,contaminated
+bland_altman,3,1.0,0.02871,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,contaminated
+bland_altman,4,0.58136,0.01957,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,contaminated
+benchmark,0,0.535,0.00117,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,null
+benchmark,1,0.15464,-0.00442,7191,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,null
+benchmark,2,0.37472,-0.009,1780,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,null
+bland_altman,0,0.52608,0.00089,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,null
+bland_altman,1,0.49309,-0.00157,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,null
+bland_altman,2,0.0,-0.00585,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,null
+bland_altman,3,0.0,-0.00585,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,null
+bland_altman,4,0.30896,-0.00775,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,10,null
+benchmark,0,0.8774,0.02927,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,contaminated
+benchmark,1,0.87596,0.05236,7191,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,contaminated
+benchmark,2,0.4073,0.00814,1780,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,contaminated
+bland_altman,0,0.8502,0.0201,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,contaminated
+bland_altman,1,0.56799,0.02996,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,contaminated
+bland_altman,2,0.97591,0.05821,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,contaminated
+bland_altman,3,1.0,0.06008,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,contaminated
+bland_altman,4,0.61525,0.03527,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,contaminated
+benchmark,0,0.56933,0.0018,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,null
+benchmark,1,0.14463,-0.00716,7191,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,null
+benchmark,2,0.32135,-0.01426,1780,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,null
+bland_altman,0,0.55729,0.00144,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,null
+bland_altman,1,0.4601,-0.00241,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,null
+bland_altman,2,0.0,-0.0096,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,null
+bland_altman,3,0.0,-0.0096,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,null
+bland_altman,4,0.27062,-0.0123,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,upstream_only,20,null
+benchmark,0,0.90727,0.00493,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,contaminated
+benchmark,1,0.94962,0.0099,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,contaminated
+benchmark,2,0.86574,0.01392,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,contaminated
+benchmark,3,0.69461,0.01306,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,contaminated
+benchmark,4,0.53277,0.00639,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,contaminated
+bland_altman,0,0.90593,0.00442,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,contaminated
+bland_altman,1,0.94427,0.00879,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,contaminated
+bland_altman,2,0.86084,0.01206,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,contaminated
+bland_altman,3,0.67766,0.01261,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,contaminated
+bland_altman,4,0.5613,0.01032,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,contaminated
+benchmark,0,0.70932,0.00122,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,null
+benchmark,1,0.63709,0.00108,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,null
+benchmark,2,0.54148,0.00073,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,null
+benchmark,3,0.49532,-0.00021,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,null
+benchmark,4,0.43736,-0.00335,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,null
+bland_altman,0,0.70263,0.00115,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,null
+bland_altman,1,0.63397,0.00102,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,null
+bland_altman,2,0.54193,0.00059,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,null
+bland_altman,3,0.49086,-0.00055,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,null
+bland_altman,4,0.45118,-0.00273,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,3,null
+benchmark,0,0.93937,0.01609,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,contaminated
+benchmark,1,0.97325,0.03387,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,contaminated
+benchmark,2,0.94202,0.04262,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,contaminated
+benchmark,3,0.80918,0.04377,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,contaminated
+benchmark,4,0.53366,0.02172,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,contaminated
+bland_altman,0,0.93134,0.01292,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,contaminated
+bland_altman,1,0.9679,0.02832,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,contaminated
+bland_altman,2,0.94068,0.03938,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,contaminated
+bland_altman,3,0.77084,0.03913,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,contaminated
+bland_altman,4,0.58671,0.03831,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,contaminated
+benchmark,0,0.66563,0.00072,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,null
+benchmark,1,0.6683,0.00089,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,null
+benchmark,2,0.53434,-0.00081,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,null
+benchmark,3,0.36112,-0.00525,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,null
+benchmark,4,0.32501,-0.01021,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,null
+bland_altman,0,0.65493,0.00049,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,null
+bland_altman,1,0.66607,0.0006,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,null
+bland_altman,2,0.53434,-0.00089,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,null
+bland_altman,3,0.35845,-0.00578,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,null
+bland_altman,4,0.34062,-0.00908,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,10,null
+benchmark,0,0.96567,0.03534,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,contaminated
+benchmark,1,0.98395,0.069,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,contaminated
+benchmark,2,0.95361,0.08073,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,contaminated
+benchmark,3,0.81186,0.07322,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,contaminated
+benchmark,4,0.50513,0.02859,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,contaminated
+bland_altman,0,0.95631,0.02716,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,contaminated
+bland_altman,1,0.98128,0.05428,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,contaminated
+bland_altman,2,0.93354,0.07357,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,contaminated
+bland_altman,3,0.75078,0.06834,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,contaminated
+bland_altman,4,0.59831,0.06353,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,contaminated
+benchmark,0,0.65626,0.00109,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,null
+benchmark,1,0.64289,0.00135,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,null
+benchmark,2,0.52944,-0.0008,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,null
+benchmark,3,0.31654,-0.00907,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,null
+benchmark,4,0.20196,-0.02137,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,null
+bland_altman,0,0.64021,0.00068,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,null
+bland_altman,1,0.63709,0.00092,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,null
+bland_altman,2,0.53122,-0.00111,2242,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,null
+bland_altman,3,0.321,-0.00978,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,null
+bland_altman,4,0.21757,-0.0195,2243,Austropotamobius torrentium (pooled),Austropotamobius_torrentium_pooled,combined,20,null
+benchmark,0,0.45382,-0.00013,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,contaminated
+benchmark,1,0.58304,0.00079,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,contaminated
+benchmark,2,0.69837,0.00266,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,contaminated
+benchmark,3,0.64011,0.00284,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,contaminated
+benchmark,4,0.5438,0.00208,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,contaminated
+bland_altman,0,0.43559,-0.00026,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,contaminated
+bland_altman,1,0.58581,0.00073,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,contaminated
+bland_altman,2,0.70234,0.00253,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,contaminated
+bland_altman,3,0.63971,0.00248,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,contaminated
+bland_altman,4,0.55569,0.00276,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,contaminated
+benchmark,0,0.48989,0.0,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,null
+benchmark,1,0.48038,4e-05,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,null
+benchmark,2,0.47483,3e-05,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,null
+benchmark,3,0.50733,0.00027,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,null
+benchmark,4,0.48197,-0.00211,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,null
+bland_altman,0,0.47404,-0.00011,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,null
+bland_altman,1,0.48236,-0.0,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,null
+bland_altman,2,0.47998,0.0,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,null
+bland_altman,3,0.50416,-0.00021,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,null
+bland_altman,4,0.49386,-0.00145,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,3,null
+benchmark,0,0.56084,0.00077,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,contaminated
+benchmark,1,0.61712,0.0023,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,contaminated
+benchmark,2,0.70194,0.00537,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,contaminated
+benchmark,3,0.65557,0.00794,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,contaminated
+benchmark,4,0.57352,0.01022,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,contaminated
+bland_altman,0,0.53468,0.00048,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,contaminated
+bland_altman,1,0.62109,0.00209,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,contaminated
+bland_altman,2,0.70908,0.00497,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,contaminated
+bland_altman,3,0.652,0.00686,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,contaminated
+bland_altman,4,0.59215,0.01221,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,contaminated
+benchmark,0,0.39754,-0.00044,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,null
+benchmark,1,0.43757,-0.0006,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,null
+benchmark,2,0.50535,-0.00032,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,null
+benchmark,3,0.60166,0.00224,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,null
+benchmark,4,0.5113,-0.00159,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,null
+bland_altman,0,0.37614,-0.00062,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,null
+bland_altman,1,0.43916,-0.00073,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,null
+bland_altman,2,0.50971,-0.00048,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,null
+bland_altman,3,0.60365,0.00187,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,null
+bland_altman,4,0.52477,-0.00075,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,local_only,10,null
+benchmark,0,0.56877,0.00095,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,contaminated
+benchmark,1,0.48395,0.00155,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,contaminated
+benchmark,2,0.11203,0.00011,6864,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,contaminated
+benchmark,3,0.4766,0.00092,705,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,contaminated
+bland_altman,0,0.55965,0.00079,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,contaminated
+bland_altman,1,0.48553,0.00098,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,contaminated
+bland_altman,2,0.30955,0.00242,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,contaminated
+bland_altman,3,0.0,-0.00096,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,contaminated
+bland_altman,4,0.13595,-0.00018,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,contaminated
+benchmark,0,0.46968,0.00043,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,null
+benchmark,1,0.51764,0.0008,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,null
+benchmark,2,0.12092,-0.00335,6864,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,null
+benchmark,3,0.54184,-0.00044,705,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,null
+bland_altman,0,0.46175,0.0003,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,null
+bland_altman,1,0.51922,0.00067,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,null
+bland_altman,2,0.33294,-0.00074,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,null
+bland_altman,3,0.0,-0.00483,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,null
+bland_altman,4,0.15379,-0.00341,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,3,null
+benchmark,0,0.53706,0.00059,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,contaminated
+benchmark,1,0.44788,6e-05,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,contaminated
+benchmark,2,0.90895,0.00257,6864,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,contaminated
+benchmark,3,0.5234,0.00731,705,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,contaminated
+bland_altman,0,0.5216,0.00021,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,contaminated
+bland_altman,1,0.45026,-0.00038,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,contaminated
+bland_altman,2,0.76298,0.0045,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,contaminated
+bland_altman,3,1.0,0.00134,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,contaminated
+bland_altman,4,0.8692,0.00403,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,contaminated
+benchmark,0,0.57313,0.00158,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,null
+benchmark,1,0.55489,0.00207,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,null
+benchmark,2,0.11422,0.00062,6864,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,null
+benchmark,3,0.36879,-0.0035,705,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,null
+bland_altman,0,0.56163,0.00136,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,null
+bland_altman,1,0.55846,0.00198,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,null
+bland_altman,2,0.3155,0.00185,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,null
+bland_altman,3,0.0,-3e-05,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,null
+bland_altman,4,0.10622,-0.0008,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,upstream_only,10,null
+benchmark,0,0.44788,0.00022,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,contaminated
+benchmark,1,0.58779,0.00221,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,contaminated
+benchmark,2,0.62624,0.00238,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,contaminated
+benchmark,3,0.57392,0.00219,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,contaminated
+benchmark,4,0.51566,0.00162,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,contaminated
+bland_altman,0,0.43757,6e-05,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,contaminated
+bland_altman,1,0.58462,0.00196,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,contaminated
+bland_altman,2,0.62505,0.00209,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,contaminated
+bland_altman,3,0.57669,0.00219,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,contaminated
+bland_altman,4,0.52755,0.00232,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,contaminated
+benchmark,0,0.38129,-0.00055,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,null
+benchmark,1,0.44233,-0.00015,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,null
+benchmark,2,0.50377,0.00035,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,null
+benchmark,3,0.53191,0.00088,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,null
+benchmark,4,0.49544,-0.00091,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,null
+bland_altman,0,0.37455,-0.00061,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,null
+bland_altman,1,0.43559,-0.00035,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,null
+bland_altman,2,0.50258,0.00026,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,null
+bland_altman,3,0.5323,0.00062,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,null
+bland_altman,4,0.50971,-0.0003,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,3,null
+benchmark,0,0.44986,0.00111,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,contaminated
+benchmark,1,0.64804,0.0079,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,contaminated
+benchmark,2,0.62386,0.00658,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,contaminated
+benchmark,3,0.52081,0.00479,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,contaminated
+benchmark,4,0.48157,0.00496,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,contaminated
+bland_altman,0,0.42648,0.00021,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,contaminated
+bland_altman,1,0.63932,0.00624,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,contaminated
+bland_altman,2,0.62782,0.0062,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,contaminated
+bland_altman,3,0.52596,0.00549,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,contaminated
+bland_altman,4,0.50456,0.0072,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,contaminated
+benchmark,0,0.26318,-0.00208,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,null
+benchmark,1,0.41577,-0.00165,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,null
+benchmark,2,0.48355,-0.00044,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,null
+benchmark,3,0.49584,-0.00019,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,null
+benchmark,4,0.47364,-0.00108,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,null
+bland_altman,0,0.25089,-0.00229,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,null
+bland_altman,1,0.40626,-0.00191,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,null
+bland_altman,2,0.48553,-0.00055,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,null
+bland_altman,3,0.49663,-0.00068,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,null
+bland_altman,4,0.49267,-0.0,2523,Austropotamobius fulcisianus (pooled),Austropotamobius_fulcisianus_pooled,combined,10,null

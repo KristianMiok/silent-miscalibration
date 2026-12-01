@@ -1,0 +1,25 @@
+subset,track,level,n_units,b_mean_coverage,b_miscovered,b_silent,b_excess_divergence,a_configs,a_silent_adj,a_miscovered_adj
+all eight,local_only,3,8,0.9874,0,0,0.0081,16,4,4
+all eight,local_only,10,8,0.9469,1,1,0.023,16,10,10
+all eight,local_only,20,7,0.8744,5,5,0.0428,14,12,12
+all eight,upstream_only,3,8,0.9945,0,0,0.004,0,0,0
+all eight,upstream_only,10,8,0.9285,1,1,0.0115,0,0,0
+all eight,upstream_only,20,7,0.7125,4,2,0.0221,0,0,0
+all eight,combined,3,8,0.9882,0,0,0.0078,16,4,4
+all eight,combined,10,8,0.9462,0,0,0.0227,16,10,10
+all eight,combined,20,7,0.8702,5,5,0.0424,14,12,12
+all eight,local+combined,3,8,0.9878,0,0,0.008,32,8,8
+all eight,local+combined,10,8,0.9465,1,1,0.0229,32,20,20
+all eight,local+combined,20,7,0.8723,10,10,0.0426,28,24,24
+four retained,local_only,3,4,0.9795,0,0,0.0124,8,4,4
+four retained,local_only,10,4,0.9123,1,1,0.0343,8,8,8
+four retained,local_only,20,4,0.8261,4,4,0.0547,8,8,8
+four retained,upstream_only,3,4,0.992,0,0,0.0053,0,0,0
+four retained,upstream_only,10,4,0.9635,0,0,0.0176,0,0,0
+four retained,upstream_only,20,4,0.6105,3,1,0.0293,0,0,0
+four retained,combined,3,4,0.9818,0,0,0.012,8,4,4
+four retained,combined,10,4,0.9107,0,0,0.0342,8,8,8
+four retained,combined,20,4,0.8195,4,4,0.0554,8,8,8
+four retained,local+combined,3,4,0.9807,0,0,0.0122,16,8,8
+four retained,local+combined,10,4,0.9115,1,1,0.0343,16,16,16
+four retained,local+combined,20,4,0.8228,8,8,0.0551,16,16,16

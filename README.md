@@ -14,7 +14,22 @@ Panel: eight crayfish units x three predictor tracks (local, upstream, combined)
 ## State of the repository
 
 - Tag `eds-submitted` (f2d80c3, 10 Jul 2026): the submitted analysis.
-- `main`: the revision. Revision analyses are `scripts/rev_eds_*.py`, their aggregate outputs `reports/rev_eds/`, the revision figures `figures/rev_eds/`.
+- Tag `eds-revision` (d44122f): the first revision (R1). Revision analyses are `scripts/rev_eds_*.py`, their aggregate outputs `reports/rev_eds/`, the revision figures `figures/rev_eds/`.
+- Tag `eds-r2`: the second revision (R2), described in the next section. Every number and figure of R2 comes from one run on the repaired analysis table; that run's outputs are in `results_r2/`.
+
+## Second revision (R2): analysis table and one-command reproduction
+
+**The analysis table.** In the stored export of the analysis table (WoC records joined to the predictors of Petko et al. 2026), the predictor columns of 33,004 records (WoCID WH7060 to WL0066) were misaligned with the occurrence columns by one to five rows. `scripts/rev2_eds_repair_master.py` rebuilds the table from that export (the predictor block sorted by record identifier, nothing dropped; 115,191 records; md5 of the repaired table `63999a8fd8cbfb5b70db94e29cf8997d`). R1 results computed on the stored export are superseded.
+
+**The deposited table.** `data/eds_r2_analysis_table.csv.gz` (md5 `6f845104963697835301eed5cc1a8640`) is the repaired table without its four coordinate columns (`lat_or`, `long_or`, `lat_snap`, `long_snap`), keyed by WoC record identifier (`WoCID`); every other field is copied byte for byte (`scripts/rev2_eds_deposit_table.py`). It keeps species, status, accuracy class, year of record, snapping distance, sub-catchment and basin identifiers and all predictors. The predictor values of each record (local and upstream, per species) are available through World of Crayfish (https://world.crayfish.ro/), without locations, under its data policy.
+
+**One command.** With the two repositories side by side (see Installation):
+
+    caffeinate -i bash scripts/reproduce_rev2_eds.sh        # about 7 h on a laptop; run again to resume
+
+prepares the deposited table, runs the companion Grid B for Protocol A (`scripts/rev2_eds_gridb.sh`), then every analysis, table and figure (`scripts/rev2_eds_chain.sh`, in the git-ignored workspace `r2/`), and finally compares every table of the new run with `results_r2/` (`scripts/rev2_eds_compare_runs.py`). From the deposited table three steps cannot run, because they need coordinates, and their committed outputs in `results_r2/` stand: the occurrence maps of Figure 2 with the regional counts of *P. clarkii* (`rev2_eds_fig_occurrences.py`), the map of Figure 6a with its corridor (`rev_eds_fig5_full.py`), and the identifier audit of the stored export (`rev2_eds_id_audit.py`). With the repaired table including coordinates (`bash scripts/reproduce_rev2_eds.sh REPAIRED.csv`) every step runs. The Odonata check reads GBIF records rather than this table (`ODONATA=1` reruns it; it needs `../filter_bias`).
+
+**Checked on 1 Dec 2026.** The command was run from the deposited table on the Mac where the reported run was made, in a separate workspace, and every table was compared with `results_r2/` (`results_r2/rerun_comparison_2026-12-01.csv`). The companion Grid B reproduced all 2,912 replicate seeds and 2,760 surfaces; 50 of the 75 tables are identical or equal within 1e-9, three need coordinates, and every number printed in the manuscript, the supplement and the response letter is reproduced. The other 22 tables differ in the third decimal in a few rows, all on the upstream-only track or in the rebuilt-reference check (cross-validated AUC, bin counts, directional gradients), and none of those values is printed. The cause is not the table: multithreaded Random Forest prediction sums its trees in a varying order, so two runs on the same table differ by up to 2.2e-16 in the member surfaces (shown with two runs of *A. astacus* on table v1), and the upstream-only track, where every first-order sub-catchment shares one prediction, turns such differences into whole blocks changing side at a bin edge or a tie.
 
 ## Headline results (revision)
 
@@ -34,12 +49,12 @@ The analysis depends on the companion study's code, `sdm-robustness`, pinned to 
 
 ## Data dependencies
 
-- **Master occurrence table** (World of Crayfish, https://world.crayfish.ro/, and Mendeley Data): `combined_data_true_master.csv`, 115,191 records, md5 `0670eba9ae3098cb6c816493d8b13f79`. The revision scripts look for it at `../sdm-robustness/data/raw/` or at the path in `TS_MASTER_CSV`; `sdm-robustness` reads it through its own configuration. Network-aware predictors come from Hydrography90m and GeoFRESH through that table.
+- **Master occurrence table**: the stored export `combined_data_true_master.csv` (115,191 records, md5 `0670eba9ae3098cb6c816493d8b13f79`) is not public; R2 runs from the deposited table `data/eds_r2_analysis_table.csv.gz` (see above). The predictor values of each record (local and upstream, per species) are available through World of Crayfish (https://world.crayfish.ro/), without locations, under its data policy. The R1 scripts look for the stored export at `../sdm-robustness/data/raw/` or at the path in `TS_MASTER_CSV`; `sdm-robustness` reads it through its own configuration. Network-aware predictors come from Hydrography90m and GeoFRESH through that table.
 - **Companion study outputs** (`sdm-robustness` v1.0): Grid B results and deterministic benchmark surfaces under `data/results/`.
 - **Record-level surfaces** (not tracked): Protocol A in `data/replicate_surfaces/` (`trustworthy-sdm-regenerate --cells full`, or `slurm/full_panel_array.sbatch`), Protocol B in `data/replicate_surfaces_protocol_b/` (`scripts/run_protocol_b.py`), revision surfaces in `data/rev_eds/`.
 - **Odonata replicate**: the `filter_bias` repository side by side (`../filter_bias`; `run_odonata_overpred.py` at 458cf94, `reports/odonata_de_annotated.csv` md5 `5cd89ceff7078d62d4a489a2267b2a5f`).
 
-## Reproducing the revision analyses
+## Reproducing the first-revision (R1) analyses
 
     scripts/reproduce_rev_eds.sh
 

@@ -1,0 +1,27 @@
+where_in_R1,quantity,R1_three_tracks,R2_local_plus_combined,note
+Abstract; 3.2,lowest coverage of any condition,"0.425 (A. astacus, upstream-only, L20)","0.784 (A. astacus, combined, L20)",the 0.48 of the abstract is an upstream-only condition
+3.2,"mean coverage, L3/L10/L20",0.990/0.941/0.819,0.988/0.947/0.872,calibrated members
+3.2,"mean coverage, uncalibrated members",0.990/0.900/0.793,0.988/0.942/0.866,
+3.2,"null-refit coverage, mean by level",0.997/0.995/0.992,0.997/0.995/0.991,the baseline without contamination
+3.2,"null-refit coverage, minimum over conditions",0.981,0.981,
+3.2; 3.3,"conditions below 0.90, L3/L10/L20",0/2/14 of 23,0/1/10 of 15,calibrated members
+3.2; 3.3,"conditions below 0.90, uncalibrated",0/6/15 of 23,0/3/10 of 15,
+3.3; 4.1; 4.2,"silent conditions (below 0.90, pass the gate after contamination)",0/2/12 of 0/2/14,0/1/10 of 0/1/10,on local + combined every miscovered condition is silent
+3.3,"contaminated CV AUC of the silent conditions, range",0.701-0.824,0.745-0.824,two L20 conditions of A. astacus sit just above the 0.70 gate
+3.1,Protocol B configurations passing the clean gate; AUC range,24 of 24; 0.64-0.90,16 of 16; 0.76-0.90,
+3.1,"member agreement (mean pairwise Spearman), range and median","-0.08-0.87, median 0.61","0.01-0.73, median 0.61",the 0.04 outlier is an upstream-only configuration
+3.4,"net inflation (excess mean signed divergence over the null), L3/L10/L20",not pooled over three tracks,0.008/0.023/0.043,already reported on local + combined in R1
+Abstract; 3.6; 4.4,mean coverage before -> after conformal calibration,0.921 -> 0.971,0.938 -> 0.966,
+3.6,"post-conformal coverage, range over conditions",0.911-0.999 (69 conditions),0.911-0.999 (46 conditions),
+3.6,"post-conformal mean coverage, L3/L10/L20",0.990/0.966/0.954,0.988/0.960/0.948,
+Abstract; 3.6; 4.4,conditions whose median interval width is unchanged,42 of 69 (24/13/5),25 of 46 (16/7/2),by level in brackets
+3.6; 4.4,"width ratio where the interval changes: n, median, range",27; 1.34; 1.00-2.11,21; 1.36; 1.00-2.11,'width inflation factor' in R1
+3.6; Fig. 4,"median width ratio over all eight units, local-only, L3/L10/L20",as in R1,1.00/1.03/1.37,unchanged
+3.6; Fig. 4,"median width ratio over all eight units, combined, L3/L10/L20",as in R1,1.00/1.07/1.58,unchanged
+3.6; 4.4,"rank correlation, per-sub-catchment width ratio vs divergence",defined in 27; negative in 10; median +0.15,defined in 21; negative in 9; median +0.07; range -0.39 to +0.41,the six positive upstream conditions leave with the track
+3.1,Protocol A configurations passing the clean gate,40 of 48,32 of 32,all eight failures are upstream-only configurations
+3.2; 3.3,"Protocol A miscovered against its own null, L3/L10/L20",8/20/24 of 40,8/20/24 of 32,
+3.3; 4.1,"Protocol A silent, L3/L10/L20",8/20/24 of 8/20/24,8/20/24 of 8/20/24,on local + combined every miscovered condition is silent
+3.2,"Protocol A null-refit coverage, median by level",0.902/0.901/0.898,0.902/0.901/0.898,
+3.2,Protocol A median coverage loss relative to the null,0.006/0.063/0.158,0.006/0.063/0.158,
+3.2,Protocol A lowest coverage at L20 (XGBoost; Random Forest),0.433/0.601,0.433/0.601,

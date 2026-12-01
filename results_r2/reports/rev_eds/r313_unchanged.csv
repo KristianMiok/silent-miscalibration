@@ -1,0 +1,17 @@
+entity_dir,n_unchanged,min_coverage,mean_coverage,first_order_enrichment,auc_low_vs_high_position,separability_auc_local,n_high,method
+Astacus_astacus,3,0.4456,0.7824,0.3589,0.1089,0.7732,2046,uncalibrated
+Austropotamobius_fulcisianus_pooled,6,0.9941,0.9969,0.0752,0.4039,0.7403,743,uncalibrated
+Austropotamobius_torrentium_pooled,4,0.5052,0.8893,0.3791,0.1554,0.6426,1029,uncalibrated
+Faxonius_limosus_alien,3,0.5247,0.837,0.3599,0.1566,0.9183,3772,uncalibrated
+Pacifastacus_leniusculus_alien,3,0.5254,0.8306,0.3893,0.138,0.8646,4142,uncalibrated
+Pontastacus_leptodactylus_pooled,6,0.5816,0.9144,0.2326,0.2651,0.7742,1463,uncalibrated
+Procambarus_clarkii_alien,7,0.9571,0.9787,0.0818,0.2638,0.7429,7693,uncalibrated
+Procambarus_clarkii_native,9,0.9883,0.9945,0.033,0.3619,0.4964,1914,uncalibrated
+Astacus_astacus,3,0.4247,0.8662,0.3589,0.1089,0.7732,2046,platt
+Austropotamobius_fulcisianus_pooled,6,0.9935,0.9969,0.0752,0.4039,0.7403,743,platt
+Austropotamobius_torrentium_pooled,5,0.8137,0.9367,0.3791,0.1554,0.6426,1029,platt
+Faxonius_limosus_alien,4,0.5256,0.8802,0.3599,0.1566,0.9183,3772,platt
+Pacifastacus_leniusculus_alien,4,0.5214,0.8707,0.3893,0.138,0.8646,4142,platt
+Pontastacus_leptodactylus_pooled,4,0.5787,0.8644,0.2326,0.2651,0.7742,1463,platt
+Procambarus_clarkii_alien,7,0.9606,0.9819,0.0818,0.2638,0.7429,7693,platt
+Procambarus_clarkii_native,9,0.9875,0.9946,0.033,0.3619,0.4964,1914,platt

@@ -1,0 +1,319 @@
+bench_decile_mid,frac_over_predicted,median_diff,n_pixels,entity,algorithm,track,level
+0.0075,0.9966555183946488,0.054772222222222236,1196,Astacus astacus,random_forest,local_only,10
+0.023,0.9716738197424892,0.06012999999999997,1165,Astacus astacus,random_forest,local_only,10
+0.038,0.956482320942883,0.07230079365079364,1103,Astacus astacus,random_forest,local_only,10
+0.058,0.9389312977099237,0.08941484126984126,1048,Astacus astacus,random_forest,local_only,10
+0.091,0.9259581881533101,0.10796769841269839,1148,Astacus astacus,random_forest,local_only,10
+0.14100000000000001,0.9035166816952209,0.10026388888888896,1109,Astacus astacus,random_forest,local_only,10
+0.20900000000000002,0.7128801431127012,0.043741111111111106,1118,Astacus astacus,random_forest,local_only,10
+0.297,0.4982142857142857,-0.00011972222222225715,1120,Astacus astacus,random_forest,local_only,10
+0.422,0.23529411764705882,-0.03813999999999998,1122,Astacus astacus,random_forest,local_only,10
+0.745,0.06893464637421665,-0.08107666666666646,1117,Astacus astacus,random_forest,local_only,10
+0.006500000000000001,0.9930434782608696,0.05061650793650794,1150,Astacus astacus,random_forest,combined,10
+0.021,0.9599345870809485,0.06180396825396824,1223,Astacus astacus,random_forest,combined,10
+0.036,0.9658767772511848,0.07436309523809527,1055,Astacus astacus,random_forest,combined,10
+0.056,0.9462659380692168,0.09472626984126986,1098,Astacus astacus,random_forest,combined,10
+0.088,0.9500875656742557,0.1097060714285714,1142,Astacus astacus,random_forest,combined,10
+0.136,0.899641577060932,0.10249891534391536,1116,Astacus astacus,random_forest,combined,10
+0.202,0.7567084078711985,0.04940746031746032,1118,Astacus astacus,random_forest,combined,10
+0.28600000000000003,0.5277020890099909,0.005551587301587335,1101,Astacus astacus,random_forest,combined,10
+0.41200000000000003,0.31377777777777777,-0.033335873015872985,1125,Astacus astacus,random_forest,combined,10
+0.743,0.07334525939177101,-0.08386039682539687,1118,Astacus astacus,random_forest,combined,10
+0.000978,1.0,0.023631907937427362,1125,Astacus astacus,xgboost,local_only,10
+0.0034599999999999995,1.0,0.04696564044182499,1125,Astacus astacus,xgboost,local_only,10
+0.0056,0.99644128113879,0.048627153822841745,1124,Astacus astacus,xgboost,local_only,10
+0.009035,0.9875555555555555,0.03894048699488242,1125,Astacus astacus,xgboost,local_only,10
+0.0155,0.949288256227758,0.05371330461154381,1124,Astacus astacus,xgboost,local_only,10
+0.028999999999999998,0.9102222222222223,0.06141658530881007,1125,Astacus astacus,xgboost,local_only,10
+0.059199999999999996,0.891459074733096,0.08621378211925428,1124,Astacus astacus,xgboost,local_only,10
+0.1311,0.776,0.08051252141594886,1125,Astacus astacus,xgboost,local_only,10
+0.33999999999999997,0.5,0.00017716145763795044,1124,Astacus astacus,xgboost,local_only,10
+0.7475,0.06933333333333333,-0.16463727901379266,1125,Astacus astacus,xgboost,local_only,10
+0.0011955,1.0,0.023227123341833553,1125,Astacus astacus,xgboost,combined,10
+0.003985,0.9973333333333333,0.04124134813124935,1125,Astacus astacus,xgboost,combined,10
+0.0062,0.9875444839857651,0.042777629336342216,1124,Astacus astacus,xgboost,combined,10
+0.009665,0.9706666666666667,0.0448818816182514,1125,Astacus astacus,xgboost,combined,10
+0.0159,0.9412811387900356,0.05850033923052251,1124,Astacus astacus,xgboost,combined,10
+0.02915,0.9191111111111111,0.06713403748969236,1125,Astacus astacus,xgboost,combined,10
+0.05954999999999999,0.9065836298932385,0.08088708678260445,1124,Astacus astacus,xgboost,combined,10
+0.12685,0.7902222222222223,0.08910137141744295,1125,Astacus astacus,xgboost,combined,10
+0.3325,0.4875444839857651,-0.003464415669441223,1124,Astacus astacus,xgboost,combined,10
+0.7444999999999999,0.07644444444444444,-0.16232900942365325,1125,Astacus astacus,xgboost,combined,10
+0.0025,0.8661270236612703,0.0031333333333333365,1606,Austropotamobius fulcisianus (pooled),random_forest,local_only,10
+0.009000000000000001,0.6892950391644909,0.002400000000000003,1149,Austropotamobius fulcisianus (pooled),random_forest,local_only,10
+0.016,0.5987084870848709,0.0017250000000000052,1084,Austropotamobius fulcisianus (pooled),random_forest,local_only,10
+0.027999999999999997,0.5569908814589666,0.0012750000000000088,1316,Austropotamobius fulcisianus (pooled),random_forest,local_only,10
+0.048,0.5647756138865369,0.0021711111111111236,1181,Austropotamobius fulcisianus (pooled),random_forest,local_only,10
+0.08099999999999999,0.5374697824335214,0.002429365079365073,1241,Austropotamobius fulcisianus (pooled),random_forest,local_only,10
+0.13699999999999998,0.4753328112764291,-0.00252777777777774,1277,Austropotamobius fulcisianus (pooled),random_forest,local_only,10
+0.22899999999999998,0.5079617834394905,0.0009494444444444194,1256,Austropotamobius fulcisianus (pooled),random_forest,local_only,10
+0.39,0.5232,0.0033838888888888807,1250,Austropotamobius fulcisianus (pooled),random_forest,local_only,10
+0.747,0.28286852589641437,-0.04170333333333326,1255,Austropotamobius fulcisianus (pooled),random_forest,local_only,10
+0.0025,0.8661270236612703,0.0031333333333333365,1606,Austropotamobius fulcisianus (pooled),random_forest,combined,10
+0.009000000000000001,0.6892950391644909,0.002400000000000003,1149,Austropotamobius fulcisianus (pooled),random_forest,combined,10
+0.016,0.5987084870848709,0.0017250000000000052,1084,Austropotamobius fulcisianus (pooled),random_forest,combined,10
+0.027999999999999997,0.5569908814589666,0.0012750000000000088,1316,Austropotamobius fulcisianus (pooled),random_forest,combined,10
+0.048,0.5647756138865369,0.0021711111111111236,1181,Austropotamobius fulcisianus (pooled),random_forest,combined,10
+0.08099999999999999,0.5374697824335214,0.002429365079365073,1241,Austropotamobius fulcisianus (pooled),random_forest,combined,10
+0.13699999999999998,0.4753328112764291,-0.00252777777777774,1277,Austropotamobius fulcisianus (pooled),random_forest,combined,10
+0.22899999999999998,0.5079617834394905,0.0009494444444444194,1256,Austropotamobius fulcisianus (pooled),random_forest,combined,10
+0.39,0.5232,0.0033838888888888807,1250,Austropotamobius fulcisianus (pooled),random_forest,combined,10
+0.747,0.28286852589641437,-0.04170333333333326,1255,Austropotamobius fulcisianus (pooled),random_forest,combined,10
+-0.00020985000000000003,0.93026941362916,0.0001808365974284243,1262,Austropotamobius fulcisianus (pooled),xgboost,local_only,10
+0.0006375,0.8191911181601903,0.00024033659283304585,1261,Austropotamobius fulcisianus (pooled),xgboost,local_only,10
+0.000963,0.7297939778129953,0.0002463542065621974,1262,Austropotamobius fulcisianus (pooled),xgboost,local_only,10
+0.00146,0.6582077716098335,0.0002822559482107559,1261,Austropotamobius fulcisianus (pooled),xgboost,local_only,10
+0.002395,0.6362916006339144,0.00045854024744282156,1262,Austropotamobius fulcisianus (pooled),xgboost,local_only,10
+0.00479,0.675654242664552,0.001341041099901001,1261,Austropotamobius fulcisianus (pooled),xgboost,local_only,10
+0.01198,0.6875495638382236,0.004407606987903514,1261,Austropotamobius fulcisianus (pooled),xgboost,local_only,10
+0.0431,0.6893819334389857,0.020080033588844044,1262,Austropotamobius fulcisianus (pooled),xgboost,local_only,10
+0.2584,0.6026962727993656,0.0316753538325429,1261,Austropotamobius fulcisianus (pooled),xgboost,local_only,10
+0.724,0.17432646592709986,-0.08242590315639975,1262,Austropotamobius fulcisianus (pooled),xgboost,local_only,10
+-0.00020985000000000003,0.93026941362916,0.0001808365974284243,1262,Austropotamobius fulcisianus (pooled),xgboost,combined,10
+0.0006375,0.8191911181601903,0.00024033659283304585,1261,Austropotamobius fulcisianus (pooled),xgboost,combined,10
+0.000963,0.7297939778129953,0.0002463542065621974,1262,Austropotamobius fulcisianus (pooled),xgboost,combined,10
+0.00146,0.6582077716098335,0.0002822559482107559,1261,Austropotamobius fulcisianus (pooled),xgboost,combined,10
+0.002395,0.6362916006339144,0.00045854024744282156,1262,Austropotamobius fulcisianus (pooled),xgboost,combined,10
+0.00479,0.675654242664552,0.001341041099901001,1261,Austropotamobius fulcisianus (pooled),xgboost,combined,10
+0.01198,0.6875495638382236,0.004407606987903514,1261,Austropotamobius fulcisianus (pooled),xgboost,combined,10
+0.0431,0.6893819334389857,0.020080033588844044,1262,Austropotamobius fulcisianus (pooled),xgboost,combined,10
+0.2584,0.6026962727993656,0.0316753538325429,1261,Austropotamobius fulcisianus (pooled),xgboost,combined,10
+0.724,0.17432646592709986,-0.08242590315639975,1262,Austropotamobius fulcisianus (pooled),xgboost,combined,10
+0.0035,0.9579901153212521,0.01151444444444445,1214,Austropotamobius torrentium (pooled),random_forest,local_only,10
+0.013,0.9391462306993642,0.017953333333333342,1101,Austropotamobius torrentium (pooled),random_forest,local_only,10
+0.024,0.9028301886792452,0.021941111111111116,1060,Austropotamobius torrentium (pooled),random_forest,local_only,10
+0.039,0.847769028871391,0.02772333333333335,1143,Austropotamobius torrentium (pooled),random_forest,local_only,10
+0.06,0.8514234875444839,0.0324742857142857,1124,Austropotamobius torrentium (pooled),random_forest,local_only,10
+0.089,0.7747747747747747,0.033445238095238077,1110,Austropotamobius torrentium (pooled),random_forest,local_only,10
+0.138,0.7887579329102448,0.05562579365079362,1103,Austropotamobius torrentium (pooled),random_forest,local_only,10
+0.23199999999999998,0.8379588182632051,0.0781311111111112,1117,Austropotamobius torrentium (pooled),random_forest,local_only,10
+0.386,0.7735346358792184,0.05548595238095247,1126,Austropotamobius torrentium (pooled),random_forest,local_only,10
+0.736,0.3431899641577061,-0.023412222222222223,1116,Austropotamobius torrentium (pooled),random_forest,local_only,10
+0.0035,0.9808811305070657,0.012924444444444448,1203,Austropotamobius torrentium (pooled),random_forest,combined,10
+0.013,0.9246636771300448,0.019288888888888894,1115,Austropotamobius torrentium (pooled),random_forest,combined,10
+0.024,0.8667279411764706,0.02248611111111111,1088,Austropotamobius torrentium (pooled),random_forest,combined,10
+0.039,0.8452895419187554,0.02942444444444447,1157,Austropotamobius torrentium (pooled),random_forest,combined,10
+0.06,0.8293577981651377,0.03132388888888889,1090,Austropotamobius torrentium (pooled),random_forest,combined,10
+0.089,0.7780847145488029,0.034044047619047606,1086,Austropotamobius torrentium (pooled),random_forest,combined,10
+0.138,0.8060230292294066,0.05855000000000002,1129,Austropotamobius torrentium (pooled),random_forest,combined,10
+0.22999999999999998,0.8373764600179695,0.0787466666666668,1113,Austropotamobius torrentium (pooled),random_forest,combined,10
+0.381,0.7765862377122431,0.0598716666666666,1119,Austropotamobius torrentium (pooled),random_forest,combined,10
+0.735,0.3240574506283663,-0.026479365079365158,1114,Austropotamobius torrentium (pooled),random_forest,combined,10
+-0.000127,0.9750445632798574,0.0006483193816772352,1122,Austropotamobius torrentium (pooled),xgboost,local_only,10
+0.000838,0.9411239964317574,0.001239873944238449,1121,Austropotamobius torrentium (pooled),xgboost,local_only,10
+0.00132,0.9045495093666369,0.0019268785137683151,1121,Austropotamobius torrentium (pooled),xgboost,local_only,10
+0.002,0.8877005347593583,0.00347623463991719,1122,Austropotamobius torrentium (pooled),xgboost,local_only,10
+0.003175,0.847457627118644,0.004426485804530481,1121,Austropotamobius torrentium (pooled),xgboost,local_only,10
+0.00544,0.8519179304192686,0.009560827165842056,1121,Austropotamobius torrentium (pooled),xgboost,local_only,10
+0.010870000000000001,0.8306595365418895,0.02490096550900489,1122,Austropotamobius torrentium (pooled),xgboost,local_only,10
+0.03165,0.8884924174843889,0.0988862059544772,1121,Austropotamobius torrentium (pooled),xgboost,local_only,10
+0.17575,0.8929527207850134,0.1815522243579229,1121,Austropotamobius torrentium (pooled),xgboost,local_only,10
+0.6515,0.27540106951871657,-0.07513755137721695,1122,Austropotamobius torrentium (pooled),xgboost,local_only,10
+-0.00014900000000000004,0.9866310160427807,0.0008529683652644356,1122,Austropotamobius torrentium (pooled),xgboost,combined,10
+0.000796,0.9464763603925067,0.001502312783850357,1121,Austropotamobius torrentium (pooled),xgboost,combined,10
+0.0012699999999999999,0.9125780553077609,0.0021232547238469123,1121,Austropotamobius torrentium (pooled),xgboost,combined,10
+0.00197,0.8814616755793226,0.0031386843009386213,1122,Austropotamobius torrentium (pooled),xgboost,combined,10
+0.00313,0.8438893844781445,0.004271275806240737,1121,Austropotamobius torrentium (pooled),xgboost,combined,10
+0.005345,0.8421052631578947,0.008678059931844473,1121,Austropotamobius torrentium (pooled),xgboost,combined,10
+0.010565,0.8351158645276292,0.020309922005981206,1122,Austropotamobius torrentium (pooled),xgboost,combined,10
+0.031,0.8831400535236396,0.10864101493110259,1121,Austropotamobius torrentium (pooled),xgboost,combined,10
+0.18085,0.9072256913470116,0.17324930199732386,1121,Austropotamobius torrentium (pooled),xgboost,combined,10
+0.657,0.26737967914438504,-0.07852839666108291,1122,Austropotamobius torrentium (pooled),xgboost,combined,10
+0.0205,0.9779195289499509,0.04220804232804233,2038,Faxonius limosus (alien),random_forest,local_only,10
+0.061,0.8724362181090545,0.06507000000000002,1999,Faxonius limosus (alien),random_forest,local_only,10
+0.099,0.7738095238095238,0.05795595238095238,2016,Faxonius limosus (alien),random_forest,local_only,10
+0.138,0.6802475502836514,0.038624444444444433,1939,Faxonius limosus (alien),random_forest,local_only,10
+0.182,0.6048899755501222,0.020406455026455023,2045,Faxonius limosus (alien),random_forest,local_only,10
+0.23399999999999999,0.5246067985794013,0.007055555555555509,1971,Faxonius limosus (alien),random_forest,local_only,10
+0.29900000000000004,0.42966360856269115,-0.01518115079365076,1962,Faxonius limosus (alien),random_forest,local_only,10
+0.393,0.2635542168674699,-0.044753783068783,1992,Faxonius limosus (alien),random_forest,local_only,10
+0.527,0.13688978359335682,-0.07238185185185192,1987,Faxonius limosus (alien),random_forest,local_only,10
+0.794,0.03219315895372234,-0.10406428571428572,1988,Faxonius limosus (alien),random_forest,local_only,10
+0.0215,0.9670275590551181,0.039020555555555565,2032,Faxonius limosus (alien),random_forest,combined,10
+0.062,0.8710659898477158,0.061982857142857145,1970,Faxonius limosus (alien),random_forest,combined,10
+0.099,0.7615,0.05461952380952382,2000,Faxonius limosus (alien),random_forest,combined,10
+0.138,0.655361596009975,0.03344936507936508,2005,Faxonius limosus (alien),random_forest,combined,10
+0.181,0.5982819605861546,0.019351111111111124,1979,Faxonius limosus (alien),random_forest,combined,10
+0.23099999999999998,0.5221456692913385,0.005270396825396845,2032,Faxonius limosus (alien),random_forest,combined,10
+0.29300000000000004,0.4379825012866701,-0.013903888888888938,1943,Faxonius limosus (alien),random_forest,combined,10
+0.384,0.29589312221672437,-0.04100931216931225,2021,Faxonius limosus (alien),random_forest,combined,10
+0.518,0.1610126582278481,-0.06733222222222246,1975,Faxonius limosus (alien),random_forest,combined,10
+0.792,0.0398989898989899,-0.10726500000000005,1980,Faxonius limosus (alien),random_forest,combined,10
+0.0020375000000000002,0.9979939819458375,0.007206350949127227,1994,Faxonius limosus (alien),xgboost,local_only,10
+0.010075,0.958876629889669,0.023217577518274385,1994,Faxonius limosus (alien),xgboost,local_only,10
+0.022949999999999998,0.8780732563973909,0.02642801889839272,1993,Faxonius limosus (alien),xgboost,local_only,10
+0.0421,0.8445336008024072,0.039032656171669566,1994,Faxonius limosus (alien),xgboost,local_only,10
+0.0718,0.7873620862587764,0.04442069791257382,1994,Faxonius limosus (alien),xgboost,local_only,10
+0.121,0.7190165579528349,0.04524735411008199,1993,Faxonius limosus (alien),xgboost,local_only,10
+0.20600000000000002,0.6504513540621866,0.050380031640330974,1994,Faxonius limosus (alien),xgboost,local_only,10
+0.345,0.5544405418966383,0.02234804630279541,1993,Faxonius limosus (alien),xgboost,local_only,10
+0.553,0.30090270812437314,-0.06500360841552419,1994,Faxonius limosus (alien),xgboost,local_only,10
+0.8325,0.05717151454363089,-0.11809156388044356,1994,Faxonius limosus (alien),xgboost,local_only,10
+0.00254,0.9949849548645938,0.007045384539136041,1994,Faxonius limosus (alien),xgboost,combined,10
+0.01148,0.9307923771313942,0.020688438275828957,1994,Faxonius limosus (alien),xgboost,combined,10
+0.026049999999999997,0.8740592072252885,0.027380203952391942,1993,Faxonius limosus (alien),xgboost,combined,10
+0.046799999999999994,0.8319959879638916,0.03349967015286287,1994,Faxonius limosus (alien),xgboost,combined,10
+0.07685,0.7953861584754263,0.043901193390289944,1994,Faxonius limosus (alien),xgboost,combined,10
+0.12395,0.7230306071249373,0.047504297892252606,1993,Faxonius limosus (alien),xgboost,combined,10
+0.20400000000000001,0.6619859578736209,0.04793482931951683,1994,Faxonius limosus (alien),xgboost,combined,10
+0.3385,0.5454089312594079,0.022250292698542284,1993,Faxonius limosus (alien),xgboost,combined,10
+0.5455,0.3370110330992979,-0.0568530405561129,1994,Faxonius limosus (alien),xgboost,combined,10
+0.8295,0.06068204613841525,-0.12101744463046388,1994,Faxonius limosus (alien),xgboost,combined,10
+0.017499999999999998,0.90587734241908,0.039511666666666674,2348,Pacifastacus leniusculus (alien),random_forest,local_only,10
+0.048,0.8111007462686567,0.05962777777777778,2144,Pacifastacus leniusculus (alien),random_forest,local_only,10
+0.073,0.7692307692307693,0.06519111111111112,2158,Pacifastacus leniusculus (alien),random_forest,local_only,10
+0.102,0.711289602855868,0.04788888888888887,2241,Pacifastacus leniusculus (alien),random_forest,local_only,10
+0.137,0.6384511481314723,0.027935793650793683,2221,Pacifastacus leniusculus (alien),random_forest,local_only,10
+0.181,0.5840336134453782,0.013911666666666642,2142,Pacifastacus leniusculus (alien),random_forest,local_only,10
+0.241,0.5063405797101449,0.0016229761904761608,2208,Pacifastacus leniusculus (alien),random_forest,local_only,10
+0.328,0.3630514705882353,-0.024553333333333288,2176,Pacifastacus leniusculus (alien),random_forest,local_only,10
+0.462,0.14221014492753623,-0.06335769841269834,2208,Pacifastacus leniusculus (alien),random_forest,local_only,10
+0.771,0.04679691049522944,-0.1034430158730158,2201,Pacifastacus leniusculus (alien),random_forest,local_only,10
+0.0155,0.9223468507333908,0.04238277777777779,2318,Pacifastacus leniusculus (alien),random_forest,combined,10
+0.043,0.8036446469248292,0.04966444444444442,2195,Pacifastacus leniusculus (alien),random_forest,combined,10
+0.066,0.7593607305936073,0.0531161111111111,2190,Pacifastacus leniusculus (alien),random_forest,combined,10
+0.093,0.7278880866425993,0.04696944444444443,2216,Pacifastacus leniusculus (alien),random_forest,combined,10
+0.126,0.6908923643054278,0.034998968253968234,2174,Pacifastacus leniusculus (alien),random_forest,combined,10
+0.16799999999999998,0.6129774505292223,0.02305333333333337,2173,Pacifastacus leniusculus (alien),random_forest,combined,10
+0.228,0.5114364135407137,0.002247063492063453,2186,Pacifastacus leniusculus (alien),random_forest,combined,10
+0.316,0.3908466819221968,-0.016832222222222304,2185,Pacifastacus leniusculus (alien),random_forest,combined,10
+0.452,0.1728950923007654,-0.060129999999999906,2221,Pacifastacus leniusculus (alien),random_forest,combined,10
+0.768,0.05162174508908177,-0.10817444444444435,2189,Pacifastacus leniusculus (alien),random_forest,combined,10
+0.0024454999999999998,0.9433106575963719,0.007330453263906141,2205,Pacifastacus leniusculus (alien),xgboost,local_only,10
+0.0075899999999999995,0.8884353741496599,0.01226920677969853,2205,Pacifastacus leniusculus (alien),xgboost,local_only,10
+0.012895,0.8271324863883848,0.013906667474657297,2204,Pacifastacus leniusculus (alien),xgboost,local_only,10
+0.02145,0.8040816326530612,0.01932655849183599,2205,Pacifastacus leniusculus (alien),xgboost,local_only,10
+0.037000000000000005,0.7764172335600907,0.029481895205875235,2205,Pacifastacus leniusculus (alien),xgboost,local_only,10
+0.06925,0.7627041742286751,0.038738923209408915,2204,Pacifastacus leniusculus (alien),xgboost,local_only,10
+0.13269999999999998,0.7224489795918367,0.05110544140140216,2205,Pacifastacus leniusculus (alien),xgboost,local_only,10
+0.2535,0.6197822141560798,0.03749365545809269,2204,Pacifastacus leniusculus (alien),xgboost,local_only,10
+0.477,0.3292517006802721,-0.054600664973258994,2205,Pacifastacus leniusculus (alien),xgboost,local_only,10
+0.8075,0.06848072562358276,-0.13652435143788655,2205,Pacifastacus leniusculus (alien),xgboost,local_only,10
+0.0026925,0.9424036281179138,0.006581019796431064,2205,Pacifastacus leniusculus (alien),xgboost,combined,10
+0.00812,0.873015873015873,0.010458146299545962,2205,Pacifastacus leniusculus (alien),xgboost,combined,10
+0.01355,0.8280399274047187,0.014308192922423283,2204,Pacifastacus leniusculus (alien),xgboost,combined,10
+0.02215,0.7972789115646258,0.021533960786958538,2205,Pacifastacus leniusculus (alien),xgboost,combined,10
+0.0374,0.7804988662131519,0.027821773228545982,2205,Pacifastacus leniusculus (alien),xgboost,combined,10
+0.06695,0.7686025408348457,0.03990801107138395,2204,Pacifastacus leniusculus (alien),xgboost,combined,10
+0.1263,0.7433106575963719,0.05757753290235995,2205,Pacifastacus leniusculus (alien),xgboost,combined,10
+0.2405,0.6429219600725953,0.046649428581198055,2204,Pacifastacus leniusculus (alien),xgboost,combined,10
+0.4585,0.3895691609977324,-0.037493008375167836,2205,Pacifastacus leniusculus (alien),xgboost,combined,10
+0.7985,0.06984126984126984,-0.13645510772864022,2205,Pacifastacus leniusculus (alien),xgboost,combined,10
+0.043500000000000004,0.9067758071850841,0.044277142857142876,2199,Pontastacus leptodactylus (pooled),random_forest,local_only,10
+0.1,0.866636322257624,0.042557777777777764,2197,Pontastacus leptodactylus (pooled),random_forest,local_only,10
+0.134,0.8253738543174144,0.037935873015873006,2073,Pontastacus leptodactylus (pooled),random_forest,local_only,10
+0.16699999999999998,0.7818428184281843,0.03156182539682541,2214,Pontastacus leptodactylus (pooled),random_forest,local_only,10
+0.202,0.7359367735936774,0.02681587301587307,2151,Pontastacus leptodactylus (pooled),random_forest,local_only,10
+0.24,0.6441484300666033,0.016792539682539687,2102,Pontastacus leptodactylus (pooled),random_forest,local_only,10
+0.28500000000000003,0.595137914913511,0.011443888888888809,2139,Pontastacus leptodactylus (pooled),random_forest,local_only,10
+0.352,0.5064874884151993,0.0006650000000000267,2158,Pontastacus leptodactylus (pooled),random_forest,local_only,10
+0.483,0.3587108827650631,-0.019528888888888873,2141,Pontastacus leptodactylus (pooled),random_forest,local_only,10
+0.7829999999999999,0.1751280857009781,-0.04883555555555541,2147,Pontastacus leptodactylus (pooled),random_forest,local_only,10
+0.043500000000000004,0.9067758071850841,0.044277142857142876,2199,Pontastacus leptodactylus (pooled),random_forest,combined,10
+0.1,0.866636322257624,0.042557777777777764,2197,Pontastacus leptodactylus (pooled),random_forest,combined,10
+0.134,0.8253738543174144,0.037935873015873006,2073,Pontastacus leptodactylus (pooled),random_forest,combined,10
+0.16699999999999998,0.7818428184281843,0.03156182539682541,2214,Pontastacus leptodactylus (pooled),random_forest,combined,10
+0.202,0.7359367735936774,0.02681587301587307,2151,Pontastacus leptodactylus (pooled),random_forest,combined,10
+0.24,0.6441484300666033,0.016792539682539687,2102,Pontastacus leptodactylus (pooled),random_forest,combined,10
+0.28500000000000003,0.595137914913511,0.011443888888888809,2139,Pontastacus leptodactylus (pooled),random_forest,combined,10
+0.352,0.5064874884151993,0.0006650000000000267,2158,Pontastacus leptodactylus (pooled),random_forest,combined,10
+0.483,0.3587108827650631,-0.019528888888888873,2141,Pontastacus leptodactylus (pooled),random_forest,combined,10
+0.7829999999999999,0.1751280857009781,-0.04883555555555552,2147,Pontastacus leptodactylus (pooled),random_forest,combined,10
+0.0066635,0.9902461681374826,0.01712671675098439,2153,Pontastacus leptodactylus (pooled),xgboost,local_only,10
+0.0185,0.9595724907063197,0.026691160692522923,2152,Pontastacus leptodactylus (pooled),xgboost,local_only,10
+0.0294,0.9158921933085502,0.03307191009322802,2152,Pontastacus leptodactylus (pooled),xgboost,local_only,10
+0.04325,0.8638475836431226,0.03738732887431979,2152,Pontastacus leptodactylus (pooled),xgboost,local_only,10
+0.06295,0.8169144981412639,0.03795798119778434,2152,Pontastacus leptodactylus (pooled),xgboost,local_only,10
+0.09335,0.7193308550185874,0.03426379707331458,2152,Pontastacus leptodactylus (pooled),xgboost,local_only,10
+0.144,0.6338289962825279,0.02773231398314238,2152,Pontastacus leptodactylus (pooled),xgboost,local_only,10
+0.249,0.5199814126394052,0.005449283060928178,2152,Pontastacus leptodactylus (pooled),xgboost,local_only,10
+0.478,0.35687732342007433,-0.0536139210065206,2152,Pontastacus leptodactylus (pooled),xgboost,local_only,10
+0.8160000000000001,0.12174721189591078,-0.09657256280382476,2152,Pontastacus leptodactylus (pooled),xgboost,local_only,10
+0.0066635,0.9902461681374826,0.01712671675098439,2153,Pontastacus leptodactylus (pooled),xgboost,combined,10
+0.0185,0.9595724907063197,0.026691160692522923,2152,Pontastacus leptodactylus (pooled),xgboost,combined,10
+0.0294,0.9158921933085502,0.03307191009322802,2152,Pontastacus leptodactylus (pooled),xgboost,combined,10
+0.04325,0.8638475836431226,0.03738732887431979,2152,Pontastacus leptodactylus (pooled),xgboost,combined,10
+0.06295,0.8169144981412639,0.03795798119778434,2152,Pontastacus leptodactylus (pooled),xgboost,combined,10
+0.09335,0.7193308550185874,0.03426379707331458,2152,Pontastacus leptodactylus (pooled),xgboost,combined,10
+0.144,0.6338289962825279,0.02773231398314238,2152,Pontastacus leptodactylus (pooled),xgboost,combined,10
+0.249,0.5199814126394052,0.005449283060928178,2152,Pontastacus leptodactylus (pooled),xgboost,combined,10
+0.478,0.35687732342007433,-0.0536139210065206,2152,Pontastacus leptodactylus (pooled),xgboost,combined,10
+0.8160000000000001,0.12174721189591078,-0.09657256280382476,2152,Pontastacus leptodactylus (pooled),xgboost,combined,10
+0.0025,0.9021323127392018,0.004345238095238098,5487,Procambarus clarkii (alien),random_forest,local_only,10
+0.01,0.763986013986014,0.004810555555555561,4576,Procambarus clarkii (alien),random_forest,local_only,10
+0.02,0.7077209687435314,0.005433333333333342,4831,Procambarus clarkii (alien),random_forest,local_only,10
+0.034999999999999996,0.6542214679677556,0.005363888888888901,4714,Procambarus clarkii (alien),random_forest,local_only,10
+0.057999999999999996,0.6265516515884705,0.005988888888888912,4753,Procambarus clarkii (alien),random_forest,local_only,10
+0.093,0.5392948173322005,0.002362222222222217,4708,Procambarus clarkii (alien),random_forest,local_only,10
+0.145,0.45418821096173734,-0.004233333333333297,4835,Procambarus clarkii (alien),random_forest,local_only,10
+0.227,0.4210636079249218,-0.01031428571428572,4795,Procambarus clarkii (alien),random_forest,local_only,10
+0.386,0.4415829145728643,-0.010205079365079361,4776,Procambarus clarkii (alien),random_forest,local_only,10
+0.747,0.17267080745341615,-0.06353043650793652,4830,Procambarus clarkii (alien),random_forest,local_only,10
+0.0025,0.9021323127392018,0.004345238095238098,5487,Procambarus clarkii (alien),random_forest,combined,10
+0.01,0.763986013986014,0.004810555555555561,4576,Procambarus clarkii (alien),random_forest,combined,10
+0.02,0.7077209687435314,0.005433333333333342,4831,Procambarus clarkii (alien),random_forest,combined,10
+0.034999999999999996,0.6542214679677556,0.005363888888888901,4714,Procambarus clarkii (alien),random_forest,combined,10
+0.057999999999999996,0.6265516515884705,0.005988888888888912,4753,Procambarus clarkii (alien),random_forest,combined,10
+0.093,0.5392948173322005,0.002362222222222217,4708,Procambarus clarkii (alien),random_forest,combined,10
+0.145,0.45418821096173734,-0.004233333333333297,4835,Procambarus clarkii (alien),random_forest,combined,10
+0.227,0.4210636079249218,-0.01031428571428572,4795,Procambarus clarkii (alien),random_forest,combined,10
+0.386,0.4415829145728643,-0.010205079365079361,4776,Procambarus clarkii (alien),random_forest,combined,10
+0.747,0.17267080745341615,-0.06353043650793652,4830,Procambarus clarkii (alien),random_forest,combined,10
+0.0016480000000000002,0.9821983026288553,0.0018442627935049433,4831,Procambarus clarkii (alien),xgboost,local_only,10
+0.004835,0.9180124223602485,0.002463580291563024,4830,Procambarus clarkii (alien),xgboost,local_only,10
+0.007655,0.8468226040157317,0.0029471742765357096,4831,Procambarus clarkii (alien),xgboost,local_only,10
+0.01221,0.7927536231884058,0.004050858287761609,4830,Procambarus clarkii (alien),xgboost,local_only,10
+0.020900000000000002,0.7501552473607949,0.005419582749406498,4831,Procambarus clarkii (alien),xgboost,local_only,10
+0.040150000000000005,0.7060041407867494,0.009470122711112104,4830,Procambarus clarkii (alien),xgboost,local_only,10
+0.0828,0.6708074534161491,0.01601186512658994,4830,Procambarus clarkii (alien),xgboost,local_only,10
+0.1715,0.6127095839370731,0.019393786539634056,4831,Procambarus clarkii (alien),xgboost,local_only,10
+0.375,0.6128364389233955,0.040133888522783934,4830,Procambarus clarkii (alien),xgboost,local_only,10
+0.7585,0.2345270130407783,-0.055471557378768965,4831,Procambarus clarkii (alien),xgboost,local_only,10
+0.0016480000000000002,0.9821983026288553,0.0018442627935049433,4831,Procambarus clarkii (alien),xgboost,combined,10
+0.004835,0.9180124223602485,0.002463580291563024,4830,Procambarus clarkii (alien),xgboost,combined,10
+0.007655,0.8468226040157317,0.0029471742765357096,4831,Procambarus clarkii (alien),xgboost,combined,10
+0.01221,0.7927536231884058,0.004050858287761609,4830,Procambarus clarkii (alien),xgboost,combined,10
+0.020900000000000002,0.7501552473607949,0.005419582749406498,4831,Procambarus clarkii (alien),xgboost,combined,10
+0.040150000000000005,0.7060041407867494,0.009470122711112104,4830,Procambarus clarkii (alien),xgboost,combined,10
+0.0828,0.6708074534161491,0.01601186512658994,4830,Procambarus clarkii (alien),xgboost,combined,10
+0.1715,0.6127095839370731,0.019393786539634056,4831,Procambarus clarkii (alien),xgboost,combined,10
+0.375,0.6128364389233955,0.040133888522783934,4830,Procambarus clarkii (alien),xgboost,combined,10
+0.7585,0.2345270130407783,-0.055471557378768965,4831,Procambarus clarkii (alien),xgboost,combined,10
+0.0005,0.851532809728908,0.0010333333333333334,3947,Procambarus clarkii (native),random_forest,local_only,10
+0.004,0.6243016759776536,0.0012166666666666697,2148,Procambarus clarkii (native),random_forest,local_only,10
+0.009000000000000001,0.5952157598499062,0.0013111111111111145,2132,Procambarus clarkii (native),random_forest,local_only,10
+0.016,0.5942982456140351,0.001769444444444451,1824,Procambarus clarkii (native),random_forest,local_only,10
+0.026000000000000002,0.5873015873015873,0.0021666666666666813,1638,Procambarus clarkii (native),random_forest,local_only,10
+0.046,0.5681462140992167,0.002984444444444463,1915,Procambarus clarkii (native),random_forest,local_only,10
+0.10099999999999999,0.5134120171673819,0.001541111111111139,1864,Procambarus clarkii (native),random_forest,local_only,10
+0.26,0.363447559709242,-0.01612222222222219,1926,Procambarus clarkii (native),random_forest,local_only,10
+0.6890000000000001,0.16398546964193045,-0.05981253968253952,1927,Procambarus clarkii (native),random_forest,local_only,10
+0.0005,0.851532809728908,0.0010333333333333334,3947,Procambarus clarkii (native),random_forest,combined,10
+0.004,0.6243016759776536,0.0012166666666666697,2148,Procambarus clarkii (native),random_forest,combined,10
+0.009000000000000001,0.5952157598499062,0.0013111111111111145,2132,Procambarus clarkii (native),random_forest,combined,10
+0.016,0.5942982456140351,0.001769444444444451,1824,Procambarus clarkii (native),random_forest,combined,10
+0.026000000000000002,0.5873015873015873,0.0021666666666666813,1638,Procambarus clarkii (native),random_forest,combined,10
+0.046,0.5681462140992167,0.002984444444444463,1915,Procambarus clarkii (native),random_forest,combined,10
+0.10099999999999999,0.5134120171673819,0.001541111111111139,1864,Procambarus clarkii (native),random_forest,combined,10
+0.26,0.363447559709242,-0.01612222222222219,1926,Procambarus clarkii (native),random_forest,combined,10
+0.6890000000000001,0.16398546964193045,-0.05981253968253952,1927,Procambarus clarkii (native),random_forest,combined,10
+-0.0003287,0.9275737196068288,8.180172177768932e-05,1933,Procambarus clarkii (native),xgboost,local_only,10
+0.0003425,0.8053830227743272,9.167728251971614e-05,1932,Procambarus clarkii (native),xgboost,local_only,10
+0.000523,0.7298136645962733,0.000106708667105219,1932,Procambarus clarkii (native),xgboost,local_only,10
+0.00082,0.667184265010352,0.00014055946182149148,1932,Procambarus clarkii (native),xgboost,local_only,10
+0.001365,0.6454451345755694,0.0002627295393419142,1932,Procambarus clarkii (native),xgboost,local_only,10
+0.00248,0.6708074534161491,0.0005111091091142346,1932,Procambarus clarkii (native),xgboost,local_only,10
+0.00541,0.6837474120082816,0.0013599252599912383,1932,Procambarus clarkii (native),xgboost,local_only,10
+0.019790000000000002,0.7085921325051759,0.006036319222766906,1932,Procambarus clarkii (native),xgboost,local_only,10
+0.1375,0.5864389233954451,0.010297921144713961,1932,Procambarus clarkii (native),xgboost,local_only,10
+0.6214999999999999,0.17028985507246377,-0.09655219838023188,1932,Procambarus clarkii (native),xgboost,local_only,10
+-0.0003287,0.9275737196068288,8.180172177768932e-05,1933,Procambarus clarkii (native),xgboost,combined,10
+0.0003425,0.8053830227743272,9.167728251971614e-05,1932,Procambarus clarkii (native),xgboost,combined,10
+0.000523,0.7298136645962733,0.000106708667105219,1932,Procambarus clarkii (native),xgboost,combined,10
+0.00082,0.667184265010352,0.00014055946182149148,1932,Procambarus clarkii (native),xgboost,combined,10
+0.001365,0.6454451345755694,0.0002627295393419142,1932,Procambarus clarkii (native),xgboost,combined,10
+0.00248,0.6708074534161491,0.0005111091091142346,1932,Procambarus clarkii (native),xgboost,combined,10
+0.00541,0.6837474120082816,0.0013599252599912383,1932,Procambarus clarkii (native),xgboost,combined,10
+0.019790000000000002,0.7085921325051759,0.006036319222766906,1932,Procambarus clarkii (native),xgboost,combined,10
+0.1375,0.5864389233954451,0.010297921144713961,1932,Procambarus clarkii (native),xgboost,combined,10
+0.6214999999999999,0.17028985507246377,-0.09655219838023188,1932,Procambarus clarkii (native),xgboost,combined,10

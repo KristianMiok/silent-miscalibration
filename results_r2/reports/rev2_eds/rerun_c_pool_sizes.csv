@@ -1,0 +1,9 @@
+entity_dir,low_records,low_records_le200,pool,pool200,benchmark,domain,needed_L20,share_of_pool_kept
+Procambarus_clarkii_alien,20382,17635,10836,9453,7693,48305,1539,0.872
+Pacifastacus_leniusculus_alien,1118,873,976,766,4142,22047,828,0.785
+Faxonius_limosus_alien,2270,1769,1997,1566,3772,19937,754,0.784
+Astacus_astacus,2532,1898,1807,1363,2046,11246,409,0.754
+Procambarus_clarkii_native,894,791,697,621,1914,19321,383,0.891
+Pontastacus_leptodactylus_pooled,906,677,626,482,1463,21521,293,0.77
+Austropotamobius_torrentium_pooled,1612,1264,1208,937,1029,11214,206,0.776
+Austropotamobius_fulcisianus_pooled,380,307,132,110,743,12615,149,0.833

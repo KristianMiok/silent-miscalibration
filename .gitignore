@@ -68,3 +68,11 @@ data/replicate_surfaces_protocol_b/
 # EDS revision intermediates: record-level sub-catchment IDs of occurrence
 # records (World of Crayfish data policy), kept local; aggregates go to reports/
 data/rev_eds/
+
+# --- R2 (EDS-2026-0083.R2): run workspace and Grid B output; the reported run is in results_r2/
+r2/
+r2_*/
+data/r2_run/
+!results_r2/figures/
+!results_r2/**/*.png
+!results_r2/**/*.pdf

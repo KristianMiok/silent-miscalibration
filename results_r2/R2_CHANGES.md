@@ -1,0 +1,29 @@
+# Changes applied to the R1 code in this workspace
+
+- scripts/run_protocol_b.py: resume an interrupted run
+- scripts/run_protocol_b.py: skip a level the unit cannot reach; resume
+- scripts/rev_eds_protocol_b_cv.py: skip a level the unit cannot reach
+- scripts/rev_eds_item3_null_directional.py: skip a level the unit cannot reach
+- scripts/rev_eds_item2b_fixed_map_calibration.py: skip a level the unit cannot reach
+- scripts/rev_eds_protocol_b_calibrated.py: skip a level the unit cannot reach
+- scripts/rev_eds_protocol_b_calibrated.py: skip a level the unit cannot reach
+- scripts/rev_eds_protocol_b_calibrated.py: skip a level the unit cannot reach
+- scripts/rev_eds_protocol_b_calibrated.py: skip a level the unit cannot reach
+- scripts/rev_eds_protocol_b_calibrated.py: skip a level the unit cannot reach
+- scripts/rev_eds_protocol_b_calibrated.py: the number of conditions follows those that exist
+- scripts/rev_eds_item4_composition.py: skip a level the unit cannot reach
+- scripts/rev_eds_item6_tables.py: skip a level the unit cannot reach
+- scripts/rev_eds_item6_tables.py: path to the companion code from TS_PAPERS
+- scripts/rev_eds_item6_tables.py: skip a level the unit cannot reach
+- scripts/rev_eds_null_coverage_flips.py: skip a level the unit cannot reach
+- scripts/rev_eds_check_interval.py: skip a level the unit cannot reach
+- scripts/rev_eds_figures.py: the number of conditions follows those that exist
+- scripts/rev_eds_item1_protocol_a_join.py: benchmark-stability fits not rerun
+- scripts/rev_eds_protocol_a_null_panel.py: read only replicates that ran
+- scripts/rev_eds_protocol_a_null_panel.py: a configuration may miss a level it cannot reach
+- make_fig5.py: Figure 5 reads the table of the run, not a fixed path to the stored table
+- make_fig5_panelA.py: Figure 5 reads the table of the run, not a fixed path to the stored table
+- scripts/rev_eds_predictors_s3.py: path to the companion code from TS_PAPERS
+- scripts/rev2_eds_rerun_ab_cv.py: skip a level the unit cannot reach
+- scripts/rev_eds_figures.py: figure S1: legend entry for excluded configurations only when there are any
+- scripts/rev_eds_null_coverage_flips.py: worked-case flips: share of the domain from the domain of the run (R1 divided by 37,449 fixed in the code)

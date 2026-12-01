@@ -1,0 +1,9 @@
+entity,track,level,algorithm,n_saved,n_new,n_common,max_abs_diff,mean_abs_diff,pass,upstream
+Astacus astacus,combined,0,glm,11246,11246,11246,0.0,0.0,True,"8bbfb1d (HEAD, tag: v1.0, origin/main, origin/HEAD, main)"
+Astacus astacus,combined,0,gam,11246,11246,11246,0.0,0.0,True,"8bbfb1d (HEAD, tag: v1.0, origin/main, origin/HEAD, main)"
+Astacus astacus,combined,0,random_forest,11246,11246,11246,0.0,0.0,True,"8bbfb1d (HEAD, tag: v1.0, origin/main, origin/HEAD, main)"
+Astacus astacus,combined,0,xgboost,11246,11246,11246,0.0,0.0,True,"8bbfb1d (HEAD, tag: v1.0, origin/main, origin/HEAD, main)"
+Astacus astacus,combined,10,glm,11246,11246,11246,0.0,0.0,True,"8bbfb1d (HEAD, tag: v1.0, origin/main, origin/HEAD, main)"
+Astacus astacus,combined,10,gam,11246,11246,11246,0.0,0.0,True,"8bbfb1d (HEAD, tag: v1.0, origin/main, origin/HEAD, main)"
+Astacus astacus,combined,10,random_forest,11246,11246,11246,0.0,0.0,True,"8bbfb1d (HEAD, tag: v1.0, origin/main, origin/HEAD, main)"
+Astacus astacus,combined,10,xgboost,11246,11246,11246,0.0,0.0,True,"8bbfb1d (HEAD, tag: v1.0, origin/main, origin/HEAD, main)"

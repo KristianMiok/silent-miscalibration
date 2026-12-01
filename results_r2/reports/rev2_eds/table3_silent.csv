@@ -1,0 +1,31 @@
+protocol,tracks,level,conditions,miscovered,silent,mean_coverage,min_coverage,baseline_coverage,cv_auc_contaminated_mean,cv_auc_contaminated_min,cv_auc_change_mean
+B (calibrated consensus),local-only,L3,8,0,0,0.987,0.963,0.997,0.816,0.733,-0.018
+B (calibrated consensus),local-only,L10,8,1,1,0.947,0.872,0.995,0.806,0.742,-0.028
+B (calibrated consensus),local-only,L20,7,5,5,0.874,0.802,0.992,0.8,0.745,-0.03
+B (calibrated consensus),combined,L3,8,0,0,0.988,0.972,0.996,0.811,0.69,-0.019
+B (calibrated consensus),combined,L10,8,0,0,0.946,0.906,0.995,0.804,0.719,-0.025
+B (calibrated consensus),combined,L20,7,5,5,0.87,0.784,0.991,0.801,0.745,-0.024
+B (calibrated consensus),local-only + combined,L3,16,0,0,0.988,0.963,0.997,0.813,0.69,-0.018
+B (calibrated consensus),local-only + combined,L10,16,1,1,0.947,0.872,0.995,0.805,0.719,-0.026
+B (calibrated consensus),local-only + combined,L20,14,10,10,0.872,0.784,0.991,0.8,0.745,-0.027
+B (calibrated consensus),upstream-only,L3,8,0,0,0.994,0.989,0.997,0.733,0.664,-0.015
+B (calibrated consensus),upstream-only,L10,8,1,1,0.928,0.599,0.995,0.726,0.626,-0.022
+B (calibrated consensus),upstream-only,L20,7,4,2,0.712,0.425,0.993,0.727,0.657,-0.027
+B (calibrated consensus),all three tracks,L3,24,0,0,0.99,0.963,0.997,0.787,0.664,-0.017
+B (calibrated consensus),all three tracks,L10,24,2,2,0.941,0.599,0.995,0.779,0.626,-0.025
+B (calibrated consensus),all three tracks,L20,21,14,12,0.819,0.425,0.992,0.776,0.657,-0.027
+A (30 replicates; RF and XGBoost),local-only,L3,16,4,4,0.867,0.719,0.901,0.832,0.788,
+A (30 replicates; RF and XGBoost),local-only,L10,16,10,10,0.793,0.512,0.901,0.817,0.774,
+A (30 replicates; RF and XGBoost),local-only,L20,14,12,12,0.709,0.434,0.898,0.8,0.732,
+A (30 replicates; RF and XGBoost),combined,L3,16,4,4,0.869,0.739,0.902,0.833,0.786,
+A (30 replicates; RF and XGBoost),combined,L10,16,10,10,0.794,0.519,0.901,0.818,0.772,
+A (30 replicates; RF and XGBoost),combined,L20,14,12,12,0.711,0.443,0.897,0.801,0.736,
+A (30 replicates; RF and XGBoost),local-only + combined,L3,32,8,8,0.868,0.719,0.902,0.832,0.786,
+A (30 replicates; RF and XGBoost),local-only + combined,L10,32,20,20,0.793,0.512,0.901,0.817,0.772,
+A (30 replicates; RF and XGBoost),local-only + combined,L20,28,24,24,0.71,0.434,0.898,0.801,0.732,
+A (30 replicates; RF and XGBoost),upstream-only,L3,0,0,0,,,,,,
+A (30 replicates; RF and XGBoost),upstream-only,L10,0,0,0,,,,,,
+A (30 replicates; RF and XGBoost),upstream-only,L20,0,0,0,,,,,,
+A (30 replicates; RF and XGBoost),all three tracks,L3,32,8,8,0.868,0.719,0.902,0.832,0.786,
+A (30 replicates; RF and XGBoost),all three tracks,L10,32,20,20,0.793,0.512,0.901,0.817,0.772,
+A (30 replicates; RF and XGBoost),all three tracks,L20,28,24,24,0.71,0.434,0.898,0.801,0.732,

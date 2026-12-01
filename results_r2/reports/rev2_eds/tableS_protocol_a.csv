@@ -1,0 +1,7 @@
+track,level,configurations,null_coverage_median,coverage_median,coverage_min,loss_median,miscovered,silent,cv_auc_contaminated_mean
+combined,3,16,0.902,0.895,0.739,0.006,4,4,0.833
+combined,10,16,0.901,0.835,0.519,0.061,10,10,0.818
+combined,20,14,0.897,0.718,0.443,0.158,12,12,0.801
+local_only,3,16,0.901,0.894,0.719,0.006,4,4,0.832
+local_only,10,16,0.901,0.832,0.512,0.063,10,10,0.817
+local_only,20,14,0.898,0.716,0.434,0.158,12,12,0.8

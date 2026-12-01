@@ -1,0 +1,17 @@
+entity_dir,track,auc,tss_at_0.5,max_tss,auc_frozen,tss_at_0.5_frozen,max_tss_frozen,mean_predictors_shared_with_frozen_set
+Procambarus_clarkii_alien,local_only,0.9028,0.6536,0.6785,0.8944,0.6491,0.6604,5.4
+Procambarus_clarkii_alien,combined,0.8994,0.6456,0.6677,0.898,0.6551,0.6656,6.0
+Pacifastacus_leniusculus_alien,local_only,0.8699,0.5736,0.6011,0.8724,0.5875,0.6151,6.0
+Pacifastacus_leniusculus_alien,combined,0.8705,0.5659,0.6027,0.8736,0.57,0.608,3.4
+Faxonius_limosus_alien,local_only,0.8111,0.4556,0.4901,0.8086,0.4397,0.4886,5.8
+Faxonius_limosus_alien,combined,0.808,0.4531,0.4858,0.8114,0.4603,0.489,4.2
+Astacus_astacus,local_only,0.8594,0.378,0.6191,0.8611,0.3917,0.6285,4.6
+Astacus_astacus,combined,0.8521,0.4622,0.6098,0.8471,0.4939,0.6023,3.8
+Procambarus_clarkii_native,local_only,0.7903,0.428,0.5414,0.781,0.4123,0.5182,5.8
+Procambarus_clarkii_native,combined,0.8186,0.4206,0.5564,0.7618,0.3958,0.5046,3.6
+Pontastacus_leptodactylus_pooled,local_only,0.8216,0.5152,0.5314,0.8153,0.5053,0.5279,3.2
+Pontastacus_leptodactylus_pooled,combined,0.8134,0.5189,0.5422,0.8218,0.5279,0.5431,5.2
+Austropotamobius_torrentium_pooled,local_only,0.7782,0.1557,0.533,0.7742,0.1184,0.5351,5.2
+Austropotamobius_torrentium_pooled,combined,0.8017,0.206,0.5872,0.7665,0.1473,0.5249,3.0
+Austropotamobius_fulcisianus_pooled,local_only,0.8575,0.5508,0.612,0.8646,0.5559,0.6367,4.4
+Austropotamobius_fulcisianus_pooled,combined,0.8542,0.5666,0.6464,0.8557,0.5829,0.631,3.6

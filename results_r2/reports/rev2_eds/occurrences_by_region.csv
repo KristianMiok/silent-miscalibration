@@ -1,0 +1,53 @@
+entity_dir,set,region,sub_catchments
+Astacus_astacus,benchmark set,Europe,2046
+Astacus_astacus,low-accuracy pool,Europe,1807
+Astacus_astacus,modelling domain,Europe,11178
+Astacus_astacus,modelling domain,West and Central Asia,68
+Austropotamobius_torrentium_pooled,benchmark set,Europe,1029
+Austropotamobius_torrentium_pooled,low-accuracy pool,Europe,1208
+Austropotamobius_torrentium_pooled,modelling domain,Europe,11214
+Austropotamobius_fulcisianus_pooled,benchmark set,Europe,743
+Austropotamobius_fulcisianus_pooled,low-accuracy pool,Europe,132
+Austropotamobius_fulcisianus_pooled,modelling domain,Europe,12615
+Pontastacus_leptodactylus_pooled,benchmark set,Europe,1360
+Pontastacus_leptodactylus_pooled,benchmark set,West and Central Asia,102
+Pontastacus_leptodactylus_pooled,benchmark set,elsewhere,1
+Pontastacus_leptodactylus_pooled,low-accuracy pool,Europe,585
+Pontastacus_leptodactylus_pooled,low-accuracy pool,West and Central Asia,40
+Pontastacus_leptodactylus_pooled,low-accuracy pool,Africa and Middle East,1
+Pontastacus_leptodactylus_pooled,modelling domain,Europe,21457
+Pontastacus_leptodactylus_pooled,modelling domain,West and Central Asia,61
+Pontastacus_leptodactylus_pooled,modelling domain,elsewhere,3
+Faxonius_limosus_alien,benchmark set,Europe,3772
+Faxonius_limosus_alien,low-accuracy pool,Europe,1997
+Faxonius_limosus_alien,modelling domain,Europe,19937
+Pacifastacus_leniusculus_alien,benchmark set,Europe,4079
+Pacifastacus_leniusculus_alien,benchmark set,East Asia,60
+Pacifastacus_leniusculus_alien,benchmark set,North America,3
+Pacifastacus_leniusculus_alien,low-accuracy pool,Europe,970
+Pacifastacus_leniusculus_alien,low-accuracy pool,East Asia,6
+Pacifastacus_leniusculus_alien,modelling domain,Europe,21781
+Pacifastacus_leniusculus_alien,modelling domain,North America,155
+Pacifastacus_leniusculus_alien,modelling domain,East Asia,111
+Procambarus_clarkii_alien,benchmark set,Europe,4692
+Procambarus_clarkii_alien,benchmark set,North America,2219
+Procambarus_clarkii_alien,benchmark set,East Asia,613
+Procambarus_clarkii_alien,benchmark set,Africa and Middle East,83
+Procambarus_clarkii_alien,benchmark set,South America,68
+Procambarus_clarkii_alien,benchmark set,elsewhere,17
+Procambarus_clarkii_alien,benchmark set,West and Central Asia,1
+Procambarus_clarkii_alien,low-accuracy pool,Europe,7579
+Procambarus_clarkii_alien,low-accuracy pool,North America,2809
+Procambarus_clarkii_alien,low-accuracy pool,East Asia,292
+Procambarus_clarkii_alien,low-accuracy pool,elsewhere,83
+Procambarus_clarkii_alien,low-accuracy pool,Africa and Middle East,43
+Procambarus_clarkii_alien,low-accuracy pool,South America,30
+Procambarus_clarkii_alien,modelling domain,North America,26125
+Procambarus_clarkii_alien,modelling domain,Europe,21702
+Procambarus_clarkii_alien,modelling domain,East Asia,241
+Procambarus_clarkii_alien,modelling domain,Africa and Middle East,202
+Procambarus_clarkii_alien,modelling domain,South America,24
+Procambarus_clarkii_alien,modelling domain,elsewhere,11
+Procambarus_clarkii_native,benchmark set,North America,1914
+Procambarus_clarkii_native,low-accuracy pool,North America,697
+Procambarus_clarkii_native,modelling domain,North America,19321
